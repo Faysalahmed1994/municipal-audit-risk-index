@@ -105,6 +105,7 @@ AL,KKCAKCDSM313,COUNTY OF CALHOUN,Anniston,2025,2025-09-GSAFAC-0000433402,2025-0
 AL,D61SKN1E1WD9,DEKALB COUNTY COMMISSION,Fort Payne,2025,2025-09-GSAFAC-0000432127,2025-09-30,2026-11-06,3754404,21,Moderate,0,0,0,21,129,0,0,late;prior_findings_reported;not_low_risk_auditee
 AL,UFEAE6KH2UB9,SMITHS WATER & SEWER AUTHORITY,Smiths Station,2025,2025-06-GSAFAC-0000428697,2025-06-30,2026-09-14,3241148,21,Moderate,0,0,0,21,168,0,0,late;prior_findings_reported;not_low_risk_auditee
 AL,XG74AY6HUQ43,COUNTY OF TALLADEGA,Talladega,2025,2025-09-GSAFAC-0000432074,2025-09-30,2026-11-30,3107770,21,Moderate,0,0,0,21,153,0,0,late;prior_findings_reported;not_low_risk_auditee
+AL,JJALS9CCJLN9,SAINT CLAIR COUNTY,Ashville,2025,2025-09-GSAFAC-0000431231,2025-09-30,2026-12-17,2087449,21,Moderate,0,0,0,21,170,0,0,late;prior_findings_reported;not_low_risk_auditee
 AL,CAZ1N2HLMKY7,MARSHALL COUNTY COMMISSION,Guntersville,2025,2025-09-GSAFAC-0000425095,2025-09-30,2026-10-19,2056149,21,Moderate,0,0,0,21,111,0,0,late;prior_findings_reported;not_low_risk_auditee
 AL,MSH4PE5Q3P63,"Perdido Bay Water, Sewer & Fire Protection District",Elberta,2025,2025-09-GSAFAC-0000426717,2025-09-30,2026-09-30,1742795,21,Moderate,0,0,0,21,92,0,0,late;prior_findings_reported;not_low_risk_auditee
 AL,H9LPAYBD9GD4,BOARD OF SCHOOL COMMISSIONERS OF MOBILE COUNTY,Mobile,2025,2025-09-GSAFAC-0000417400,2025-09-30,2026-06-11,106319833,20,Moderate,0,6,5,9,0,3,0,fs_significant_deficiency;questioned_costs;prior_findings_reported;not_low_risk_auditee
@@ -707,7 +708,6 @@ AR,TFZYMC65N8U5,ARHEALTH VENTURES INC,Little Rock,2025,2025-06-GSAFAC-0000385081
 AR,GFQEJBTVLHA6,LAWRENCE COUNTY ARKANSAS,Walnut Ridge,2025,2025-12-GSAFAC-0000426432,2025-12-31,2026-08-19,1541994,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 AR,YL45JLS7DN31,CITY OF CLARKSVILLE,Clarksville,2025,2025-12-GSAFAC-0000428223,2025-12-31,2026-09-09,1490045,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 AR,PHS6GNUFJZP1,Heber Springs Water and Wastewater Utility,Heber Springs,2025,2025-09-GSAFAC-0000394277,2025-09-30,2026-01-13,1461190,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
-AR,FSTCM2SLKWS9,Moberly Housing Authority,Moberly,2025,2025-03-GSAFAC-0000386317,2025-03-31,2025-11-06,1426686,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 AR,JUKHNLFUJM21,"STONE COUNTY, ARKANSAS",Mountain View,2025,2025-12-GSAFAC-0000420282,2025-12-31,2026-06-15,1393272,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 AR,WJ16Q932HEA5,CITY OF NEWPORT,Newport,2025,2025-12-GSAFAC-0000422818,2025-12-31,2026-07-02,1374913,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 AR,TLP8V6F7N7X1,CITY OF JASPER,Jasper,2025,2025-12-GSAFAC-0000419474,2025-12-31,2026-07-08,1258965,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -737,11 +737,9 @@ AR,CDR3T29NUH41,CRAIGHEAD COUNTY,Jonesboro,2025,2025-12-GSAFAC-0000428847,2025-1
 AR,JBMLW6N98W49,"City of Hot Springs, Arkansas",Hot Springs,2025,2025-12-GSAFAC-0000406788,2025-12-31,2026-06-22,4945259,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,D7UHGDT96DS9,Joplin Housing Authority,Joplin,2025,2025-03-GSAFAC-0000388079,2025-03-31,2025-11-26,4843397,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,K6H4JH3GUMT3,TEXARKANA AIRPORT AUTHORITY,Texarkana,2025,2025-12-GSAFAC-0000426935,2025-12-31,2026-08-24,4761538,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-AR,JLVLJC2LVL77,Poplar Bluff Housing Authority,Poplar Bluff,2025,2025-03-GSAFAC-0000387157,2025-03-31,2025-11-14,4638404,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,LLB9Y8DK1RJ6,Greenwood School District No. 25,Greenwood,2025,2025-06-GSAFAC-0000393488,2025-06-30,2026-01-09,4332201,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,HJKRCEHAW6G4,Northwest Regional Housing Authority,Harrison,2025,2025-12-GSAFAC-0000414640,2025-12-31,2026-06-08,3947824,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,EJ39YN8F6WG5,BAXTER COUNTY GOVERNMENT,Mountain Home,2025,2025-12-GSAFAC-0000427451,2025-12-31,2026-09-14,3672384,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-AR,XDKVMJZKDQK3,Union County Housing Authority,Anna,2025,2025-03-GSAFAC-0000381131,2025-03-31,2025-09-17,3611625,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,KEPKEVVMS2F3,"City of Conway, Arkansas",Conway,2025,2025-12-GSAFAC-0000419695,2025-12-31,2026-09-24,3573686,5,Low,0,0,0,5,0,1,0,prior_findings_reported
 AR,KFC8A8NEEGM7,Trumann Housing Authority,Trumann,2025,2025-12-GSAFAC-0000430105,2025-12-31,2026-09-24,3142105,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,FMK3JM3Z5N73,"City of North Little Rock, AR",North Little Rock,2025,2025-12-GSAFAC-0000429397,2025-12-31,2026-09-28,3054510,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -752,9 +750,7 @@ AR,ZJKVDUMLZJ69,Farmington School District #6,Farmington,2025,2025-06-GSAFAC-000
 AR,YMY6PVZ7ALJ6,Mexico Housing Authority,Mexico,2025,2025-03-GSAFAC-0000384903,2025-03-31,2025-10-14,1876441,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,TXKTQC48R4M5,Prairie Grove School District,Prairie Grove,2025,2025-06-GSAFAC-0000402633,2025-06-30,2026-03-03,1693201,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,KQN8LSPLFAM9,Marshall Housing Authority,Marshall,2025,2025-03-GSAFAC-0000385415,2025-03-31,2025-10-14,1686612,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-AR,KJ3TNKE62UF6,Alton Housing Authority,Alton,2025,2025-03-GSAFAC-0000386315,2025-03-31,2025-10-28,1603114,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,DNA5HB9N27B6,Conway County Housing Authority,Morrilton,2025,2025-06-GSAFAC-0000407573,2025-06-30,2026-03-12,1593802,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-AR,CTM3DDNRCWH4,Gallatin County Housing Authority,Shawneetown,2025,2025-03-GSAFAC-0000387725,2025-03-31,2025-11-18,1362150,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,JDKAHKEMDUX3,Lavaca School District No. 3,Lavaca,2025,2025-06-GSAFAC-0000409304,2025-06-30,2026-03-19,1292620,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,N9R3CFXL4NK7,Polk County Housing Authority,Mena,2025,2025-09-GSAFAC-0000417886,2025-09-30,2026-05-08,1217213,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 AR,C2UYF16WN3N6,Pope County Public Facilities Board,Russleville,2025,2025-06-GSAFAC-0000403668,2025-06-30,2026-02-17,1160541,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -789,6 +785,7 @@ AZ,LV2FCT5QC3P1,WILSON ELEMENTARY SCHOOL DISTRICT NO. 7,Phoenix,2025,2025-06-GSA
 AZ,WGJQNAYRBJD5,City of Holbrook,Holbrook,2025,2025-06-GSAFAC-0000393056,2025-06-30,2026-06-15,3008013,38,Elevated,0,21,0,17,77,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 AZ,UCR4F6KPM3L6,"City of Winslow, Arizona",Winslow,2025,2025-06-GSAFAC-0000390286,2025-06-30,2026-03-31,2877030,38,Elevated,0,15,6,17,1,2,2,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 AZ,K3DNKVDKZKR7,PEACH SPRINGS SCHOOL DISTRICT 8,Peach Springs,2025,2025-06-GSAFAC-0000419284,2025-06-30,2026-05-27,2452313,38,Elevated,0,21,0,17,58,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+AZ,YHZTMFA7CDN4,Oak Creek Domestic Water Improvement District,Sedona,2025,2025-06-GSAFAC-0000432306,2025-06-30,2026-12-21,6137336,37,Elevated,0,10,6,21,266,4,2,fs_significant_deficiency;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 AZ,JCCRL6RBCJM1,CITY OF BENSON,Benson,2025,2025-06-GSAFAC-0000417165,2025-06-30,2026-05-04,2063603,37,Elevated,0,15,5,17,35,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 AZ,VVQ2WTDB2KK3,Pinon Unified School District No. 4,Pinon,2025,2025-06-GSAFAC-0000414272,2025-06-30,2026-03-31,13774385,35,Elevated,0,15,3,17,1,1,1,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 AZ,MXSLB6SCUAR5,SANDERS UNIFIED SCHOOL DISTRICT NO. 18,Sanders,2025,2025-06-GSAFAC-0000420471,2025-06-30,2026-06-10,10961606,35,Elevated,0,15,3,17,72,1,1,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
@@ -1041,6 +1038,7 @@ CA,GJCUV6J9UJG3,Housing Authority of the City of Needles,Needles,2025,2025-06-GS
 CA,DJFBNCL1VYE3,RIALTO UNIFIED SCHOOL DISTRICT,Rialto,2025,2025-06-GSAFAC-0000410706,2025-06-30,2026-04-23,84176181,46,Elevated,0,19,10,17,24,11,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 CA,L2GTUNHW81V1,Yolo County Transportation District,Woodland,2025,2025-06-GSAFAC-0000408970,2025-06-30,2026-04-29,8133832,46,Elevated,0,15,14,17,30,13,13,fs_material_weakness;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 CA,WZA5SJ4PNCV3,Plumas Unified School District,Quincy,2025,2025-06-GSAFAC-0000401988,2025-06-30,2026-02-23,3460427,46,Elevated,22,15,0,9,0,0,0,going_concern;fs_opinion_qualified;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
+CA,YUJJHEWCPLZ5,CITY OF BAKERSFIELD,Bakersfield,2025,2025-06-GSAFAC-0000438115,2025-06-30,2026-12-23,63039231,45,Elevated,0,19,5,21,268,37,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 CA,NEWGFCTPANF5,Colusa County One-Stop,Colusa,2025,2025-06-GSAFAC-0000414131,2025-06-30,2026-03-31,1579756,45,Elevated,0,19,9,17,1,7,7,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 CA,D4UJHDF2HKV4,Monterey One Water,Monterey,2025,2025-06-GSAFAC-0000412866,2025-06-30,2026-04-01,13068144,44,Elevated,0,19,8,17,2,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 CA,L4T7VLFSZGG8,East Bay Regional Park District,Oakland,2025,2025-12-GSAFAC-0000428459,2025-12-31,2026-10-06,6101594,44,Elevated,0,21,10,13,6,1,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;questioned_costs;late;prior_findings_reported
@@ -1073,6 +1071,7 @@ CA,URTFA4RAHEJ3,CITY OF ORANGE HOUSING AUTHORITY,Orange,2025,2025-09-GSAFAC-0000
 CA,J8D7H97CWYK5,City of Clearlake,Clearlake,2025,2025-06-GSAFAC-0000436449,2025-06-30,2026-12-07,2327526,36,Elevated,0,15,0,21,252,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 CA,E24KEACXA856,CITY OF EL SEGUNDO,El Segundo,2025,2025-06-GSAFAC-0000426534,2025-06-30,2026-11-02,2299442,36,Elevated,0,15,0,21,217,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 CA,EUPGJVXPY451,City of Mendota,Mendota,2025,2025-06-GSAFAC-0000411843,2025-06-30,2026-03-31,888764,36,Elevated,0,19,0,17,1,1,0,fs_material_weakness;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+CA,HES3JS8VPXS5,Housing Authority of the County of Contra Costa,Martinez,2025,2025-03-GSAFAC-0000394190,2025-03-31,2025-12-22,247246921,35,Elevated,0,4,22,9,0,2,2,program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;repeat_finding;prior_findings_reported;not_low_risk_auditee
 CA,EG8WAM315LZ5,Housing Authority of the County of Kern,Bakersfield,2025,2025-06-GSAFAC-0000432808,2025-06-30,2026-10-19,63004238,35,Elevated,0,15,3,17,203,1,1,fs_material_weakness;repeat_finding;late;prior_findings_reported
 CA,R8L1DRLVBNX8,MT. DIABLO UNIFIED SCHOOL DISTRICT,Concord,2025,2025-06-GSAFAC-0000393518,2025-06-30,2025-12-23,32035965,35,Elevated,0,21,5,9,0,2,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 CA,F1PCXJ132PP5,VICTOR VALLEY UNION HIGH SCHOOL DISTRICT,Victorville,2025,2025-06-GSAFAC-0000409315,2025-06-30,2026-03-24,28556806,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
@@ -1126,6 +1125,7 @@ CA,LGX9DJSENBJ9,San Mateo Foster City School District,Foster City,2025,2025-06-G
 CA,N3XWMNUZY541,CITY OF PERRIS,Perris,2025,2025-06-GSAFAC-0000411892,2025-06-30,2026-03-30,6478204,27,Moderate,0,15,3,9,0,1,1,fs_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 CA,XEC7UKY93LA4,"GRASS VALLEY, CITY OF",Grass Valley,2025,2025-06-GSAFAC-0000422962,2025-06-30,2026-06-29,6455902,27,Moderate,0,6,0,21,91,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 CA,LM2VLKJB8NT9,"LA HABRA, CITY OF",La Habra,2025,2025-06-GSAFAC-0000423597,2025-06-30,2026-07-08,6133174,27,Moderate,0,0,6,21,100,2,2,repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+CA,FPWUQ2623E81,Workforce Alliance of the North Bay,Napa,2025,2025-06-GSAFAC-0000440331,2025-06-30,2026-12-23,5638583,27,Moderate,0,0,6,21,268,3,2,repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 CA,C1H8SPDCULC7,CITY OF PLACERVILLE,Placerville,2025,2025-06-GSAFAC-0000422876,2025-06-30,2026-06-30,4421659,27,Moderate,0,6,0,21,92,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 CA,ESVHBF86ETK6,CITY OF SELMA,Selma,2025,2025-09-GSAFAC-0000435788,2025-09-30,2026-12-02,3945326,27,Moderate,0,6,0,21,155,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 CA,DJBVYNK4LEK8,CITY OF HEMET,Hemet,2025,2025-06-GSAFAC-0000432440,2025-06-30,2026-10-12,3212156,27,Moderate,0,6,0,21,196,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
@@ -1375,6 +1375,7 @@ CA,RA53W7NH64C4,Montebello Unified School District,Montebello,2025,2025-06-GSAFA
 CA,GBGFQX2NM836,LAST FRONTIER HEALTHCARE DISTRICT,Alturas,2025,2025-06-GSAFAC-0000407985,2025-06-30,2026-03-17,51516757,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 CA,HXUHWVTYGN89,Chula Vista Elementary School District,Chula Vista,2025,2025-06-GSAFAC-0000403422,2025-06-30,2026-02-20,34103232,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 CA,HNEAQFHNYBB3,Alhambra Unified School District,Alhambra,2025,2025-06-GSAFAC-0000400676,2025-06-30,2026-02-18,31593412,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
+CA,DAMBLMMM6949,North Charleston Housing Authority,North Charleston,2025,2025-06-GSAFAC-0000386527,2025-06-30,2026-01-14,29019343,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 CA,TSNLKFSSC999,Pasadena Unified School District,Pasadena,2025,2025-06-GSAFAC-0000406411,2025-06-30,2026-03-16,23690008,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 CA,ZY5NJUKCSBJ6,MAYERS MEMORIAL HOSPITAL DISTRICT,Fall Rivers Mills,2025,2025-06-GSAFAC-0000406724,2025-06-30,2026-03-05,20061000,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 CA,EVFFKS9KJAN8,CITY OF SANTA CLARITA,Santa Clarita,2025,2025-06-GSAFAC-0000393815,2025-06-30,2025-12-23,19819784,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
@@ -2670,7 +2671,6 @@ DC,RM4HCLL1LD75,District of Columbia Housing Authority,Washington,2025,2025-09-G
 DC,L4LNHMPBL2Q3,"CITY OF PLATTSMOUTH, NE",Plattsmouth,2025,2025-09-GSAFAC-0000413989,2025-09-30,2026-04-14,41190584,15,Moderate,0,6,0,9,0,0,0,fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
 DC,TJCNP7NHK943,DISTRICT OF COLUMBIA COURTS,Washington,2025,2025-09-GSAFAC-0000405276,2025-09-30,2026-05-13,4228866,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DC,FWW8D9RGBBY5,EDUCATIONAL SERVICE UNIT NO. 1,Wakefield,2025,2025-08-GSAFAC-0000405790,2025-08-31,2026-03-26,1458692,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
-DC,LBUJLL83NF95,HOWARD COUNTY PUBLIC SCHOOL SYSTEM,Ellicott City,2025,2025-06-GSAFAC-0000394335,2025-06-30,2025-12-23,58753902,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 DC,NE3JSLQVNMZ3,Metropolitan Washington Council of Governments,Washington,2025,2025-06-GSAFAC-0000407834,2025-06-30,2026-03-13,14172861,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 DC,HYNFVJL5A3V3,DISTRICT OF COLUMBIA HOUSING FINANCE AGENCY,Washington,2025,2025-09-GSAFAC-0000400572,2025-09-30,2026-02-25,4768591,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 DE,EB9NNDJ3QKB3,TOWN OF SMYRNA TOWN HALL,Smyrna,2025,2025-12-GSAFAC-0000430368,2025-12-31,2026-12-14,1485862,38,Elevated,0,21,0,17,75,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
@@ -2687,6 +2687,7 @@ DE,H3FVKV1KDVW5,Kent County Levy Court,Dover,2025,2025-06-GSAFAC-0000401462,2025
 DE,M1XHTRRBXZX7,"The Board of Public Works of the City of Lewes, Delaware",Lewes,2025,2025-03-GSAFAC-0000379458,2025-03-31,2025-09-29,4603226,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DE,LRFBX279Q669,City of Rehoboth,Rehoboth,2025,2025-03-GSAFAC-0000386449,2025-03-31,2025-10-29,3060979,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DE,KKJFC11GNKD7,"Town of Milton, Delaware",Milton,2025,2025-09-GSAFAC-0000402138,2025-09-30,2026-02-18,2867025,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
+DE,MMXMZ6BG7GG1,SCHOOL DISTRICT OF HAVERFORD TOWNSHIP,Havertown,2025,2025-06-GSAFAC-0000391472,2025-06-30,2025-12-29,2735560,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DE,QJRYF8N727D6,Town of Middletown,Middletown,2025,2025-06-GSAFAC-0000387332,2025-06-30,2026-01-09,2082201,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DE,MXEUGUTAJAX8,Aspira of Delaware Charter,Newark,2025,2025-06-GSAFAC-0000391115,2025-06-30,2025-12-18,1890097,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 DE,UWDBH5Z7YVK5,Academia Antonia Alonso Charter School,Newark,2025,2025-06-GSAFAC-0000405557,2025-06-30,2026-02-25,1761516,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -3172,6 +3173,7 @@ FL,X1Q5YX92BLJ7,Union County Housing Authority,Lake Butler,2025,2025-03-GSAFAC-0
 FL,HWVAB8RLGGK6,"ACADEMIR CHARTER SCHOOLS, INC. D/B/A ACADEMIR CHARTER SCHOOL MIDDLE",Miami,2025,2025-06-GSAFAC-0000413132,2025-06-30,2026-03-30,780771,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 GA,CSNXSPFB25U7,Rabun County Water and Sewer Authority,Clayton,2025,2025-06-GSAFAC-0000432329,2025-06-30,2026-10-20,1822420,62,High,0,25,16,21,204,2,0,fs_material_weakness;fs_significant_deficiency;program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 GA,THMJXFSHF576,BERRIEN COUNTY BOARD OF EDUCATION,Nashville,2025,2025-06-GSAFAC-0000434079,2025-06-30,2026-11-30,5435464,57,High,0,25,11,21,245,6,2,fs_material_weakness;fs_significant_deficiency;program_material_weakness;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+GA,ZQCUJAQUZ4K1,CITY OF COLLEGE PARK,Atlanta,2025,2025-06-GSAFAC-0000439585,2025-06-30,2026-12-18,2020850,56,High,0,19,16,21,263,1,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 GA,JQJ6AU6QJL26,MERIWETHER COUNTY BOARD OF EDUCATION,Greenville,2025,2025-06-GSAFAC-0000427526,2025-06-30,2026-10-02,8205419,55,High,0,25,9,21,186,1,1,fs_material_weakness;fs_significant_deficiency;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 GA,R6ATNDUCEMH1,"City of McDonough, Georgia",Mcdonough,2025,2025-06-GSAFAC-0000420529,2025-06-30,2026-06-09,9499668,53,Elevated,0,25,11,17,71,4,2,fs_material_weakness;fs_significant_deficiency;program_material_weakness;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 GA,KCD2ZLHBUWB8,LIBERTY COUNTY BOARD OF EDUCATION,Hinesville,2025,2025-06-GSAFAC-0000426547,2025-06-30,2026-09-22,25850167,51,Elevated,0,19,11,21,176,3,0,fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
@@ -3180,6 +3182,7 @@ GA,K6ZWKBPU4RF4,TERRELL COUNTY BOARD OF EDUCATION,Dawson,2025,2025-06-GSAFAC-000
 GA,CJJHMRJEJ7J9,TALBOT COUNTY BOARD OF EDUCATION,Talbotton,2025,2025-06-GSAFAC-0000426183,2025-06-30,2026-09-08,2480046,51,Elevated,0,10,20,21,162,5,3,fs_significant_deficiency;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 GA,V4LVV81NY9W1,COUNTY OF ELBERT,Elberton,2025,2025-06-GSAFAC-0000429659,2025-06-30,2026-09-24,1676340,51,Elevated,0,21,9,21,178,12,12,fs_material_weakness;fs_significant_deficiency;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 GA,EXQAC6ZJV8V3,Harris County Board of Commissioners,Hamilton,2025,2025-06-GSAFAC-0000402372,2025-06-30,2026-06-11,4205234,47,Elevated,15,15,0,17,73,0,0,going_concern;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+GA,XV4EDL4GX9C5,CITY OF DAHLONEGA,Dahlonega,2025,2025-09-GSAFAC-0000438288,2025-09-30,2026-12-22,1114804,47,Elevated,0,21,5,21,175,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 GA,DZH2KPVGDKJ3,Evans County Board of Education,Claxton,2025,2025-06-GSAFAC-0000419008,2025-06-30,2026-07-23,4254449,45,Elevated,0,19,5,21,115,3,0,fs_material_weakness;program_material_weakness;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 GA,FNQVQK6ERQK6,WALKER COUNTY WATER & SEWERAGE AUTHORITY,Flintstone,2025,2025-09-GSAFAC-0000432480,2025-09-30,2026-10-15,26966652,43,Elevated,7,15,0,21,107,0,0,fs_opinion_qualified;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 GA,HAAWKXL2PLE3,City of Atlanta,Atlanta,2025,2025-06-GSAFAC-0000411235,2025-06-30,2026-11-06,198278876,42,Elevated,0,4,17,21,221,43,2,program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
@@ -3213,6 +3216,7 @@ GA,LUJ2LTXZBX26,Clayton County Board of Commissioners,Jonesboro,2025,2025-06-GSA
 GA,FNSWME2KENG3,"BANKS COUNTY, GEORGIA",Homer,2025,2025-06-GSAFAC-0000395194,2025-06-30,2026-01-08,6838393,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 GA,UFMBAJZS2YE7,"FRANKLIN COUNTY, GEORGIA",Carnesville,2025,2025-06-GSAFAC-0000394876,2025-06-30,2025-12-23,2715254,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 GA,NNB2QCJHY4Y3,"PEACH COUNTY, GEORGIA",Fort Valley,2025,2025-09-GSAFAC-0000406383,2025-09-30,2026-03-10,1552652,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
+GA,GLVXURNDZE73,CITY OF EASTMAN,Eastman,2025,2025-12-GSAFAC-0000438403,2025-12-31,2026-12-22,2841968,34,Moderate,0,6,11,17,83,2,2,fs_significant_deficiency;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 GA,NJNUW2PLC876,Baxley and Appling County Hospital Authority,Baxley,2025,2025-08-GSAFAC-0000386487,2025-08-31,2026-06-01,861706,34,Moderate,0,21,0,13,1,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported
 GA,GML8R2P1GWU9,"City of Social Circle, GA",Social Circle,2025,2025-06-GSAFAC-0000395473,2025-06-30,2026-01-05,3637160,33,Moderate,0,19,5,9,0,1,0,fs_material_weakness;program_material_weakness;questioned_costs;prior_findings_reported;not_low_risk_auditee
 GA,KRAFM1XHLZK5,Telfair County,Mcrae Helena,2025,2025-06-GSAFAC-0000396014,2025-06-30,2026-10-28,12534133,32,Moderate,0,15,0,17,212,0,0,fs_material_weakness;late;prior_findings_reported
@@ -3249,9 +3253,11 @@ GA,JWMAK2KDYFM5,TELFAIR COUNTY SCHOOL DISTRICT,Mc Rae Helena,2025,2025-06-GSAFAC
 GA,NW1THM6M1CR5,Chattahoochee County Board of Education,Cusseta,2025,2025-06-GSAFAC-0000417541,2025-06-30,2026-07-07,3798007,27,Moderate,0,6,0,21,99,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,ZEXSHEB2ZR72,HEARD COUNTY BOARD OF EDUCATION,Franklin,2025,2025-06-GSAFAC-0000428043,2025-06-30,2026-11-19,3552919,27,Moderate,0,6,0,21,234,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,M8YABMYN1PK5,CITY OF COMMERCE,Commerce,2025,2025-06-GSAFAC-0000424566,2025-06-30,2026-10-07,2880135,27,Moderate,0,6,0,21,191,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+GA,R11TERK42D91,IRWIN COUNTY BOARD OF EDUCATION,Ocilla,2025,2025-06-GSAFAC-0000433799,2025-06-30,2026-12-22,2521975,27,Moderate,0,6,0,21,267,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,JK8FEMY7P6C1,CALHOUN COUNTY SCHOOL DISTRICT,Edison,2025,2025-06-GSAFAC-0000426243,2025-06-30,2026-09-16,2172742,27,Moderate,0,6,0,21,170,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,CQ16CGLTHPB7,"City of Cleveland, GA",Cleveland,2025,2025-06-GSAFAC-0000406836,2025-06-30,2026-09-30,2007441,27,Moderate,0,6,0,21,184,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,UT2DVGHUFZU3,MILLER COUNTY BOARD OF EDUCATION,Colquitt,2025,2025-06-GSAFAC-0000419752,2025-06-30,2026-08-14,1652845,27,Moderate,0,6,0,21,137,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+GA,QHMSQ892MTA5,OCONEE COMMUNITY SERVICE BOARD,Milledgeville,2025,2025-06-GSAFAC-0000437780,2025-06-30,2026-12-21,1012350,27,Moderate,0,6,0,21,266,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 GA,ZC1LF7GBVLN8,DEKALB COUNTY BOARD OF HEALTH,Decatur,2025,2025-06-GSAFAC-0000412454,2025-06-30,2026-03-30,8677962,26,Moderate,0,21,0,5,0,0,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported
 GA,NYMAJQPBJQN4,JONES COUNTY SCHOOL DISTRICT,Gray,2025,2025-06-GSAFAC-0000418743,2025-06-30,2026-07-06,8294795,26,Moderate,0,0,5,21,98,3,0,questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 GA,XDN8M9L8QNY9,"City of Cartersville, Georgia",Cartersville,2025,2025-06-GSAFAC-0000397993,2025-06-30,2026-01-13,8533902,25,Moderate,0,15,5,5,0,1,0,fs_material_weakness;questioned_costs;prior_findings_reported
@@ -3673,6 +3679,7 @@ IA,XXK6KQ7PUQH1,EAGLE GROVE COMMUNITY SCHOOL DISTRICT,Eagle Grove,2025,2025-06-G
 IA,C4E5RXJLNSG8,Shenandoah Community School District,Shenandoah,2025,2025-06-GSAFAC-0000414891,2025-06-30,2026-04-09,1033368,45,Elevated,0,19,9,17,10,3,3,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 IA,W7VLLTML9H44,South Central Calhoun Community School District,Rockwell City,2025,2025-06-GSAFAC-0000415119,2025-06-30,2026-04-09,840660,45,Elevated,0,19,9,17,10,3,3,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 IA,DBJRW255QJ75,WAYNE COMMUNITY SCHOOL DISTRICT,Corydon,2025,2025-06-GSAFAC-0000420393,2025-06-30,2026-06-29,970707,43,Elevated,0,19,3,21,91,1,1,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+IA,H56DLT568MV1,City of Windsor Heights,Windsor Heights,2025,2025-06-GSAFAC-0000439668,2025-06-30,2026-12-22,851200,43,Elevated,7,15,0,21,267,0,0,fs_opinion_qualified;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 IA,VT7JNE7SJW13,WEBSTER COUNTY,Fort Dodge,2025,2025-06-GSAFAC-0000423645,2025-06-30,2026-07-09,4742665,42,Elevated,0,21,0,21,101,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 IA,WJLVHHQF3V65,COUNTY OF LYON,Rock Rapids,2025,2025-06-GSAFAC-0000426112,2025-06-30,2026-08-10,4213508,42,Elevated,0,21,0,21,133,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 IA,PL3MLMD6SSM7,CITY OF MARSHALLTOWN,Marshalltown,2025,2025-06-GSAFAC-0000421692,2025-06-30,2026-06-25,3928155,42,Elevated,10,15,0,17,87,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
@@ -4249,6 +4256,7 @@ IL,EJAFFC7PRWJ6,CARROLLTON CUSD #1,Carrollton,2025,2025-06-GSAFAC-0000393506,202
 IL,LBENVANMRCG9,City of Sparta,Sparta,2025,2025-03-GSAFAC-0000390127,2025-03-31,2025-12-19,839001,30,Moderate,0,21,0,9,0,0,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
 IL,TV55DNJRVNV5,Crab Orchard Community Unit School District No. 3,Marion,2025,2025-06-GSAFAC-0000390432,2025-06-30,2026-01-16,828559,30,Moderate,10,6,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IL,CZDBENDJ43M7,Village of Tilton,Tilton,2025,2025-04-GSAFAC-0000386577,2025-04-30,2025-10-31,774361,30,Moderate,15,6,0,9,0,0,0,going_concern;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
+IL,DFL6SBRHFUH4,HOUSING AUTHORITY OF CHAMPAIGN COUNTY,Champaign,2025,2025-12-GSAFAC-0000439584,2025-12-31,2026-12-18,25188922,29,Moderate,0,6,6,17,79,2,2,fs_significant_deficiency;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 IL,DDKNC6RAUSA5,CITY OF BERWYN,Berwyn,2025,2025-12-GSAFAC-0000433176,2025-12-31,2026-09-30,14695446,29,Moderate,0,15,5,9,0,0,0,fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IL,SGDNYNJ3M3N7,Belleville Public Schools District 118,Belleville,2025,2025-06-GSAFAC-0000393241,2025-06-30,2026-01-08,8030835,29,Moderate,0,15,5,9,0,1,0,fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IL,LMBJYQSK9NC6,West Harvey-Dixmoor School District 147,Harvey,2025,2025-06-GSAFAC-0000398677,2025-06-30,2026-01-26,6762854,29,Moderate,0,15,5,9,0,3,0,fs_material_weakness;questioned_costs;prior_findings_reported;not_low_risk_auditee
@@ -4282,6 +4290,7 @@ IL,X2LNNKKJS9G9,"City of Canton, Illinois",Canton,2025,2025-04-GSAFAC-0000403963
 IL,WDKSKK87F6E5,BELLE VALLEY SCHOOL DISTRICT NO. 119,Belleville,2025,2025-06-GSAFAC-0000411976,2025-06-30,2026-03-31,1617620,27,Moderate,10,0,0,17,1,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 IL,HJTRASVANTM5,"woodford county, illinois",Eureka,2025,2025-11-GSAFAC-0000416014,2025-11-30,2026-04-20,1350083,27,Moderate,0,15,3,9,0,2,1,fs_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 IL,DLYYYPMNKVN7,PERU ELEMENTARY SCHOOL DISTRICT NO. 124,Peru,2025,2025-06-GSAFAC-0000414929,2025-06-30,2026-04-10,1241707,27,Moderate,10,0,0,17,11,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
+IL,LJYFF3U6XRU6,VILLAGE OF FORRESTON,Forreston,2025,2025-04-GSAFAC-0000439735,2025-04-30,2026-12-18,1157873,27,Moderate,0,6,0,21,322,1,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 IL,QCR2JBDSPNX3,OTTAWA HIGH SCHOOL DISTRICT NO. 140,Ottawa,2025,2025-06-GSAFAC-0000414899,2025-06-30,2026-04-08,883444,27,Moderate,10,0,0,17,9,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 IL,NYKUTCEJ1HX7,PONTIAC WILLIAM HOLIDAY SCHOOL DISTRICT NO. 105,Fairview Heights,2025,2025-06-GSAFAC-0000416431,2025-06-30,2026-04-24,808839,27,Moderate,10,0,0,17,25,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 IL,RUL2Z6LBKLK3,Teutopolis CUSD 50,Teutopolis,2025,2025-06-GSAFAC-0000414627,2025-06-30,2026-04-02,777142,27,Moderate,10,0,0,17,3,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
@@ -4721,6 +4730,7 @@ IL,Y1PNNB3LG125,PAXTON-BUCKLEY-LODA CUSD NO. 10,Paxton,2025,2025-06-GSAFAC-00003
 IL,US9KDK4QB8B3,Hinsdale Township High School District 86,Hinsdale,2025,2025-06-GSAFAC-0000409548,2025-06-30,2026-03-19,1450300,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 IL,G1JBFWDSH3K4,CHESTER COMMUNITY UNIT SCHOOL DISTRICT NO. 139,Chester,2025,2025-06-GSAFAC-0000387576,2025-06-30,2025-12-02,1446387,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 IL,YRZCN47U85E6,LEBANON HOUSING AUTHORITY,Lebanon,2025,2025-12-GSAFAC-0000428851,2025-12-31,2026-09-15,1436596,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
+IL,FSTCM2SLKWS9,Moberly Housing Authority,Moberly,2025,2025-03-GSAFAC-0000386317,2025-03-31,2025-11-06,1426686,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 IL,LGCNNMXLT3A9,CITY OF STREATOR,Streator,2025,2025-12-GSAFAC-0000422572,2025-12-31,2026-07-16,1403897,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 IL,T4LPS4MC1P61,Christopher Unit School District #99,Christopher,2025,2025-06-GSAFAC-0000396426,2025-06-30,2026-01-06,1399096,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 IL,LEK4HJXNVV75,Kankakee Valley Airport Authority,Kankakee,2025,2025-04-GSAFAC-0000390167,2025-04-30,2025-12-12,1370032,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -4831,6 +4841,7 @@ IL,JQU1RY4VN2B6,CITY OF DEKALB,Dekalb,2025,2025-12-GSAFAC-0000422521,2025-12-31,
 IL,DK6EHC5TM119,RANTOUL CITY SCHOOL DSITRICT NO. 137,Rantoul,2025,2025-06-GSAFAC-0000387487,2025-06-30,2025-12-07,7057252,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,DKXMWU9UGD35,METROPOLITAN AIRPORT AUTHORITY OF PEORIA,Peoria,2025,2025-02-GSAFAC-0000378741,2025-02-28,2025-08-29,6806113,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,LC8QQDC3DKW8,Menard County Housing Authority,Petersburg,2025,2025-12-GSAFAC-0000416517,2025-12-31,2026-05-11,6791045,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IL,CMK3AAYK13D7,ASHEBORO HOUSING AUTHORITY,Asheboro,2025,2025-03-GSAFAC-0000389079,2025-03-31,2025-12-16,6715437,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,XKVUMPN8PBN1,CITY OF EVANSTON,Evanston,2025,2025-12-GSAFAC-0000430022,2025-12-31,2026-09-25,6686817,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,LMS2D7853EL4,Sangamon Mass Transit District,Springfield,2025,2025-06-GSAFAC-0000392403,2025-06-30,2026-01-21,6620644,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,GXMAJ7A65676,DIXON PUBLIC SCHOOL DISTRICT NO. 170,Dixon,2025,2025-06-GSAFAC-0000405287,2025-06-30,2026-02-24,6563743,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -4853,6 +4864,7 @@ IL,M5TZRYH7T645,Springfield Airport Authority,Springfield,2025,2025-06-GSAFAC-00
 IL,RBVGSNZ16M16,HIGHLAND COMMUNITY COLLEGE DISTRICT 519,Freeport,2025,2025-06-GSAFAC-0000405348,2025-06-30,2026-02-25,4775549,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,W7F2K5FX4LF7,Moline Housing Authority,Moline,2025,2025-03-GSAFAC-0000384763,2025-03-31,2025-10-16,4731326,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,DJJLBY8BEYM5,City of Champaign,Champaign,2025,2025-06-GSAFAC-0000406082,2025-06-30,2026-03-03,4641099,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IL,JLVLJC2LVL77,Poplar Bluff Housing Authority,Poplar Bluff,2025,2025-03-GSAFAC-0000387157,2025-03-31,2025-11-14,4638404,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,GL45ADFMRGQ3,REGIONAL TRANSPORTATION AUTHORITY,Chicago,2025,2025-12-GSAFAC-0000421463,2025-12-31,2026-09-23,4611740,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,W6L4U1NWLFF7,Maine Township High School District No. 207,Park Ridge,2025,2025-06-GSAFAC-0000389848,2025-06-30,2025-12-08,4567232,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,J158S5A9YZE7,HOUSING AUTHORITY OF THE COUNTY OF MARION,Centralia,2025,2025-12-GSAFAC-0000426258,2025-12-31,2026-08-12,4541526,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -4870,6 +4882,7 @@ IL,Q5U4LBX59KG4,Macomb Community Unit School District #185,Macomb,2025,2025-06-G
 IL,EM97XUHCSCT3,Shawnee Community College District #531,Ullin,2025,2025-06-GSAFAC-0000393960,2025-06-30,2025-12-22,3687929,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,KH9RD8TK5B61,FRANKLIN COUNTY HOUSING AUTHORITY,West Frankfort,2025,2025-12-GSAFAC-0000428361,2025-12-31,2026-09-09,3660013,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,KFA6W3SPZJT7,City of Moline,Moline,2025,2025-12-GSAFAC-0000416462,2025-12-31,2026-06-20,3650741,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IL,XDKVMJZKDQK3,Union County Housing Authority,Anna,2025,2025-03-GSAFAC-0000381131,2025-03-31,2025-09-17,3611625,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,L1RQMKMJYF76,"City of Cape Girardeau, Missouri",Cape Girardeau,2025,2025-06-GSAFAC-0000404461,2025-06-30,2026-02-19,3583336,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,F7BDPKTKKNJ6,Plano Community Unit School District No. 88,Plano,2025,2025-06-GSAFAC-0000399320,2025-06-30,2026-02-10,3560573,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,Z6EVDLN2GK48,Community High School District No. 155,Crystal Lake,2025,2025-06-GSAFAC-0000398893,2025-06-30,2026-01-16,3415265,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -4939,6 +4952,7 @@ IL,ZULNMQE3BJX5,Poinsett County Housing Authority,Marked Tree,2025,2025-06-GSAFA
 IL,NMREMSM6N4Q7,NORTHWEST SUBURBAN SPECIAL EDUCATION ORGANIZATION - SEJA NO. 805,Mount Prospect,2025,2025-06-GSAFAC-0000390082,2025-06-30,2025-12-16,1653798,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,GTMNXN7JAVM3,City of Jacksonville,Jacksonville,2025,2025-12-GSAFAC-0000427014,2025-12-31,2026-08-25,1645040,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,KXJ1UQEAJH84,GRAYSLAKE COMMUNITY HIGH SCHOOL DISTRICT NO. 127,Grayslake,2025,2025-06-GSAFAC-0000395560,2025-06-30,2026-01-08,1624086,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IL,KJ3TNKE62UF6,Alton Housing Authority,Alton,2025,2025-03-GSAFAC-0000386315,2025-03-31,2025-10-28,1603114,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,TWK4DBKYSF26,HOUSING AUTHORITY OF CITY OF ROLLA,Rolla,2025,2025-12-GSAFAC-0000430455,2025-12-31,2026-09-25,1577752,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,ZLHTLNY8ZLQ3,VILLAGE OF PLAINFIELD,Plainfield,2025,2025-04-GSAFAC-0000385317,2025-04-30,2025-10-22,1572950,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,NNFKXVE96W35,VILLAGE OF HOFFMAN ESTATES,Hoffman Estates,2025,2025-12-GSAFAC-0000421432,2025-12-31,2026-06-23,1548347,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -4953,6 +4967,7 @@ IL,ZJTMUEXXRNC9,BATESVILLE HOUSING AUTHORITY,Batesville,2025,2025-09-GSAFAC-0000
 IL,LRWBM45Z6MT9,HOUSING AUTHORITY OF WESTON MO,Weston,2025,2025-09-GSAFAC-0000419093,2025-09-30,2026-05-26,1426532,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,CJVYR6ALJJN6,Johnsburg Community Unit School District No. 12,Johnsburg,2025,2025-06-GSAFAC-0000390242,2025-06-30,2025-12-16,1401444,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,D5HGKASDDZ14,VILLAGE OF MOUNT PROSPECT,Mount Prospect,2025,2025-12-GSAFAC-0000421578,2025-12-31,2026-06-25,1397615,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IL,CTM3DDNRCWH4,Gallatin County Housing Authority,Shawneetown,2025,2025-03-GSAFAC-0000387725,2025-03-31,2025-11-18,1362150,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,KG1XPP9KQR73,HOMEWOOD-FLOSSMOOR COMMUNITY HIGH SCHOOL DISTRICT 233,Flossmoor,2025,2025-06-GSAFAC-0000390244,2025-06-30,2025-12-10,1357192,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,MKCBK4CKLSM3,Fulton Housing Authority,Fulton,2025,2025-03-GSAFAC-0000385523,2025-03-31,2025-10-15,1354579,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IL,KNVZVJCHYV84,Rockridge Community Unit School District No. 300,Taylor Ridge,2025,2025-06-GSAFAC-0000398038,2025-06-30,2026-02-06,1339896,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -5075,6 +5090,7 @@ IN,ESNKX6LVHRL8,Northeast School Corporation,Shelburn,2025,2025-06-GSAFAC-000040
 IN,NJK6EX93U571,Pike County School Corporation,Petersburg,2025,2025-06-GSAFAC-0000395839,2025-06-30,2026-01-07,4308040,40,Elevated,10,4,17,9,0,7,2,fs_opinion_disclaimer_or_adverse;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;prior_findings_reported;not_low_risk_auditee
 IN,N4VBK81F11U5,CITY OF GARY,Gary,2025,2025-12-GSAFAC-0000430946,2025-12-31,2026-09-30,19143441,39,Elevated,10,15,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IN,LLN8KM3BRNA7,Seymour Community School Corporation,Seymour,2025,2025-06-GSAFAC-0000398652,2025-06-30,2026-02-09,18015519,39,Elevated,10,15,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
+IN,MC6JU39EU5W3,PORTER COUNTY BOARD OF COMMISSIONERS,Valparaiso,2025,2025-12-GSAFAC-0000425110,2025-12-31,2026-12-21,8156082,39,Elevated,0,19,3,17,82,1,1,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 IN,QDLVAYPMGUS6,CITY OF WARSAW,Warsaw,2025,2025-12-GSAFAC-0000429514,2025-12-31,2026-09-29,7625378,39,Elevated,10,15,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IN,NMRSLASC8RP5,TOWN OF FLORA,Flora,2025,2025-12-GSAFAC-0000421573,2025-12-31,2026-07-13,7559307,39,Elevated,10,15,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 IN,T47VMLEAA4J4,CITY OF LOGANSPORT,Logansport,2025,2025-12-GSAFAC-0000429588,2025-12-31,2026-09-23,5882046,39,Elevated,10,15,5,9,0,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
@@ -5175,6 +5191,7 @@ IN,FN1LK4SLF4U9,Sunman-Dearborn Community School Corporation,St Leon,2025,2025-0
 IN,R3AUSJ3CW284,Yorktown Community Schools,Yorktown,2025,2025-06-GSAFAC-0000396137,2025-06-30,2026-01-09,5515967,23,Moderate,10,4,0,9,0,3,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 IN,CJB8AJJYM7L5,Nineveh-Hensley-Jackson United School Corporation,Trafalgar,2025,2025-06-GSAFAC-0000394798,2025-06-30,2026-01-05,3447843,23,Moderate,10,4,0,9,0,4,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 IN,QMYJXQMKU829,CITY OF AUBURN CITY HALL,Auburn,2025,2025-12-GSAFAC-0000424341,2025-12-31,2026-08-13,2610968,23,Moderate,10,4,0,9,0,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;prior_findings_reported;not_low_risk_auditee
+IN,DN3JH4ABQWE7,CITY OF WESTFIELD,Westfield,2025,2025-12-GSAFAC-0000439067,2025-12-31,2026-12-23,2500246,23,Moderate,0,6,0,17,84,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 IN,SMNNZR3N6M39,CITY OF GREENSBURG,Greensburg,2025,2025-12-GSAFAC-0000425100,2025-12-31,2026-08-12,2399055,23,Moderate,10,4,0,9,0,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 IN,ETN8QVA981S7,FRANKLIN COUNTY,Brookville,2025,2025-12-GSAFAC-0000424286,2025-12-31,2026-08-03,1508786,23,Moderate,10,4,0,9,0,2,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 IN,UC2LTU2LWHF1,City of Indianapolis,Indianapolis,2025,2025-12-GSAFAC-0000409357,2025-12-31,2026-06-26,114175316,20,Moderate,0,15,0,5,0,0,0,fs_material_weakness;prior_findings_reported
@@ -5305,6 +5322,7 @@ IN,C2UJCNNC8QF8,HOUSING AUTHORITY OF THE CITY OF CHARLESTOWN,Charlestown,2025,20
 IN,MA6AXYXVZND3,Housing Authority of the City of Bedford,Bedford,2025,2025-03-GSAFAC-0000381885,2025-03-31,2025-09-29,1704676,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IN,ZNEXNY3DYND3,PERU HOUSING AUTHORITY,Peru,2025,2025-12-GSAFAC-0000421740,2025-12-31,2026-06-22,1490119,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 IN,H3RXGB4L4121,Rockport Housing Authority,Rockport,2025,2025-09-GSAFAC-0000410125,2025-09-30,2026-03-25,1099324,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+IN,D7AEVFC13LW6,Housing Authority of the City of Tell City,Tell City,2025,2025-06-GSAFAC-0000387399,2025-06-30,2025-11-12,933456,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 KS,HYBLRF71JUT3,Newton Housing Authority,Newton,2025,2025-06-GSAFAC-0000412336,2025-06-30,2026-03-31,3737249,50,Elevated,0,19,14,17,1,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 KS,D62RPXS5MWJ5,"Southwest Kansas Area Cooperative, District Number 613",Dodge City,2025,2025-06-GSAFAC-0000400492,2025-06-30,2026-01-28,2780836,46,Elevated,22,15,0,9,0,0,0,going_concern;fs_opinion_qualified;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
 KS,X2ETJ7NBFAG5,HOUSING AUTHORITY OF THE CITY OF SALINA,Salina,2025,2025-06-GSAFAC-0000412260,2025-06-30,2026-03-30,2509323,45,Elevated,0,25,11,9,0,2,0,fs_material_weakness;fs_significant_deficiency;program_material_weakness;fs_material_noncompliance;program_modified_opinion;prior_findings_reported;not_low_risk_auditee
@@ -5324,7 +5342,6 @@ KS,RN6SR5HCMK79,CITY OF OLATHE,Olathe,2025,2025-12-GSAFAC-0000427561,2025-12-31,
 KS,LSNCMLLDGYN3,CITY OF BEL AIRE,Bel Aire,2025,2025-12-GSAFAC-0000430026,2025-12-31,2026-09-29,4484400,30,Moderate,0,21,0,9,0,0,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
 KS,Z5F1QBSNXHM7,"SEWARD COUNTY, KANSAS",Liberal,2025,2025-12-GSAFAC-0000428003,2025-12-31,2026-09-08,1630459,30,Moderate,0,21,0,9,0,0,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
 KS,M3Q3BBBUACL3,Halstead Housing Authority,Halstead,2025,2025-06-GSAFAC-0000410877,2025-06-30,2026-03-24,853864,30,Moderate,0,21,0,9,0,1,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
-KS,MVQHM9HPA7C1,"City of Monett, Missouri",Monett,2025,2025-03-GSAFAC-0000412010,2025-03-31,2026-03-27,1554152,28,Moderate,0,15,0,13,86,0,0,fs_material_weakness;late;prior_findings_reported
 KS,K5VMT1EMA3P4,UNIFIED SCHOOL DISTRICT NO. 480,Liberal,2025,2025-06-GSAFAC-0000396543,2025-06-30,2026-05-13,7468468,27,Moderate,0,0,10,17,44,2,0,fs_material_noncompliance;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
 KS,SRS5A64BPVG4,"DOUGLAS, COUNTY OF",Lawrence,2025,2025-12-GSAFAC-0000433886,2025-12-31,2026-11-25,4897144,27,Moderate,10,0,0,17,56,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 KS,F4U5BCH27NL8,"BURR OAK, CITY OF",Burr Oak,2025,2025-12-GSAFAC-0000434319,2025-12-31,2026-10-19,1054295,27,Moderate,10,0,0,17,19,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
@@ -5535,6 +5552,7 @@ KY,M64VELKAFM76,GALLATIN COUNTY FISCAL COURT,Warsaw,2025,2025-06-GSAFAC-00004246
 KY,C8FGJ5JX29M4,"Maysville, City of",Maysville,2025,2025-06-GSAFAC-0000427118,2025-06-30,2026-08-28,1591967,40,Elevated,0,19,0,21,151,2,0,fs_material_weakness;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 KY,NNAKVJLY5RN8,BOWLING GREEN WARREN COUNTY REGIONAL AIR,Bowling Green,2025,2025-06-GSAFAC-0000428652,2025-06-30,2026-09-11,1817692,39,Elevated,0,15,3,21,165,1,1,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 KY,GK4ZL4GQ1DT1,"COMPRENEND, INC.",Maysville,2025,2025-06-GSAFAC-0000407744,2025-06-30,2026-03-15,1786230,39,Elevated,15,15,0,9,0,0,0,going_concern;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
+KY,SD6NBGKJPVX3,CITY OF FULTON,Fulton,2025,2025-06-GSAFAC-0000437473,2025-06-30,2026-12-21,925780,39,Elevated,7,6,5,21,266,0,0,fs_opinion_qualified;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 KY,V3KGV5KYN7V4,Adair County School District,Columbia,2025,2025-06-GSAFAC-0000409494,2025-06-30,2026-04-06,8802311,38,Elevated,0,21,0,17,7,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 KY,SLWFEA6B4DF3,Grant County School District,Williamstown,2025,2025-06-GSAFAC-0000410195,2025-06-30,2026-04-01,6828986,38,Elevated,0,21,0,17,2,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 KY,ELKQTBMF8KJ1,OHIO VALLEY EDUCATIONAL COOPERATIVE,Shelbyville,2025,2025-06-GSAFAC-0000426411,2025-06-30,2026-08-18,32457823,36,Elevated,0,15,0,21,141,1,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
@@ -5558,6 +5576,7 @@ KY,UMZVRLLCY5T7,Pike County Fiscal Court,Pikeville,2025,2025-06-GSAFAC-000041672
 KY,F58LFLHMKX96,Kenton County Fiscal Court,Covington,2025,2025-06-GSAFAC-0000415086,2025-06-30,2026-04-15,4204604,27,Moderate,10,0,0,17,16,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 KY,P3ZAMPAAUAN2,Hardin County Fiscal Court,Elizabethtown,2025,2025-06-GSAFAC-0000415084,2025-06-30,2026-04-08,1391030,27,Moderate,10,0,0,17,9,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 KY,Q76NJBURC922,FAYETTE COUNTY PUBLIC SCHOOLS,Lexington,2025,2025-06-GSAFAC-0000398841,2025-06-30,2026-01-22,66887586,26,Moderate,0,21,0,5,0,0,0,fs_material_weakness;fs_significant_deficiency;prior_findings_reported
+KY,XEF5JKCPY2L3,DANVILLE BOYLE COUNTY AIRPORT,Danville,2025,2025-06-GSAFAC-0000439494,2025-06-30,2026-12-22,1390935,26,Moderate,0,0,5,21,267,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 KY,MN8PKX24AQY7,Transit Authority of Northern Kentucky,Ft Wright,2025,2025-06-GSAFAC-0000411787,2025-06-30,2026-03-30,22877968,24,Moderate,0,15,0,9,0,0,0,fs_material_weakness;prior_findings_reported;not_low_risk_auditee
 KY,G573QX9V6RF9,Housing Authority of Covington,Covington,2025,2025-06-GSAFAC-0000409410,2025-06-30,2026-03-20,5680715,24,Moderate,0,15,0,9,0,2,0,fs_material_weakness;prior_findings_reported;not_low_risk_auditee
 KY,HGFBB7M1LNZ8,KNOTT COUNTY WATER AND SEWER DISTRICT,Vicco,2025,2025-12-GSAFAC-0000414026,2025-12-31,2026-04-14,4496421,24,Moderate,0,15,0,9,0,0,0,fs_material_weakness;prior_findings_reported;not_low_risk_auditee
@@ -6127,6 +6146,9 @@ LA,U5JFZ7FHY461,PLAQUEMINES PARISH HOSPITAL SERVICE DISTRICT NUMBER ONE,Port Sul
 LA,FKC1DCDDP894,District Attorney of the Twenty-First Judicial District,Amite,2025,2025-12-GSAFAC-0000423046,2025-12-31,2026-06-30,1172844,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 LA,CHWJN3HF8LV9,"Terrebonne Council in Aging, Inc.",Houma,2025,2025-06-GSAFAC-0000404554,2025-06-30,2026-03-05,1158439,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 LA,J2D5RMDKJZ44,Housing Authority of the Town of Mamou,Mamou,2025,2025-06-GSAFAC-0000410659,2025-06-30,2026-03-24,1020555,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+MA,J9PM6BDSCA98,DENNIS-YARMOUTH REGIONAL SCHOOL DISTRICT,South Yarmouth,2025,2025-06-GSAFAC-0000440832,2025-06-30,2026-12-23,5683414,64,High,7,19,17,21,268,4,2,fs_opinion_qualified;fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+MA,G4X6GJF8HCE5,SILVER LAKE REGIONAL SCHOOL DISTRICT,Kingston,2025,2025-06-GSAFAC-0000435288,2025-06-30,2026-12-23,1336272,64,High,7,19,17,21,268,4,2,fs_opinion_qualified;fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+MA,HHGQZJ98QQ44,CITY OF HAVERHILL,Haverhill,2025,2025-06-GSAFAC-0000439550,2025-06-30,2026-12-18,26411005,60,High,0,19,20,21,263,59,10,fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MA,TNFVASFZZEA7,PEABODY HOUSING AUTHORITY,Peabody,2025,2025-06-GSAFAC-0000421244,2025-06-30,2026-09-30,8722221,52,Elevated,0,19,12,21,184,4,2,fs_material_weakness;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MA,FQ3MLTMWJSE8,Town of Concord,Concord,2025,2025-06-GSAFAC-0000427714,2025-06-30,2026-09-02,2568978,46,Elevated,0,19,6,21,156,2,0,fs_material_weakness;program_material_weakness;program_modified_opinion;late;prior_findings_reported;not_low_risk_auditee
 MA,XHXAF2L6J9N3,TOWN OF WINCHENDON,Winchendon,2025,2025-06-GSAFAC-0000438456,2025-06-30,2026-12-16,10234131,45,Elevated,0,15,9,21,261,3,3,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
@@ -6401,6 +6423,7 @@ MA,VSA5NLHR81F3,Greater Lowell Technical High School,Tyngsborough,2025,2025-06-G
 MA,GXMHHN5MZQZ5,BARNSTABLE HOUSING AUTHORITY,Hyannis,2025,2025-12-GSAFAC-0000424155,2025-12-31,2026-09-11,8156834,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MA,MBC3RBMH4SF1,"Town of Chelmsford, Massachusetts",Chelmsford,2025,2025-06-GSAFAC-0000401010,2025-06-30,2026-01-30,6726874,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MA,GFGWCNA65QH6,BERKSHIRE REGIONAL PLANNING COMMISSION,Pittsfield,2025,2025-06-GSAFAC-0000394274,2025-06-30,2026-01-29,6171675,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+MA,GA1QBJ276NK6,YARMOUTH HOUSING AUTHORITY,South Yarmouth,2025,2025-03-GSAFAC-0000385629,2025-03-31,2025-10-17,6103584,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MA,VTGNXAQ248G3,"Town of Winchester, Massachusetts",Winchester,2025,2025-06-GSAFAC-0000402916,2025-06-30,2026-03-02,6049770,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MA,DNYLKJ363MN6,LEOMINSTER HOUSING AUTHORITY,Leominster,2025,2025-12-GSAFAC-0000426506,2025-12-31,2026-09-30,5809637,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MA,RN85Z579Z2V1,TOWN OF WALPOLE,Walpole,2025,2025-06-GSAFAC-0000409877,2025-06-30,2026-03-19,5607693,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -6563,6 +6586,7 @@ MD,QNSMBNNCT225,SOUTHERN COLUMBIA AREA SCHOOL DISTRICT,Catawissa,2025,2025-06-GS
 MD,NKUJZ83VKP51,"MONTGOMERY COUNTY, MARYLAND",Rockville,2025,2025-06-GSAFAC-0000407969,2025-06-30,2026-03-30,232633957,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MD,T1NLM7QKN7V4,Montgomery County Public Schools,Rockville,2025,2025-06-GSAFAC-0000394685,2025-06-30,2026-01-06,197636529,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MD,CJGNN8VNULJ6,DISTRICT OF COLUMBIA WATER AND SEWER AUTHORITY,Washington,2025,2025-09-GSAFAC-0000401767,2025-09-30,2026-02-24,71780580,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+MD,LBUJLL83NF95,HOWARD COUNTY PUBLIC SCHOOL SYSTEM,Ellicott City,2025,2025-06-GSAFAC-0000394335,2025-06-30,2025-12-23,58753902,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MD,YAALVYBSJWY1,"Harford County, Maryland",Bel Air,2025,2025-06-GSAFAC-0000405714,2025-06-30,2026-03-11,39986666,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MD,FJJQCCXBQBK5,FREDERICK COUNTY BOARD OF EDUCATION/PUBLIC SCHOOLS,Frederick,2025,2025-06-GSAFAC-0000398939,2025-06-30,2026-01-30,39757962,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MD,K9VMLKYJNYP7,"FREDERICK COUNTY, MARYLAND",Frederick,2025,2025-06-GSAFAC-0000406682,2025-06-30,2026-03-11,37112785,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -6653,6 +6677,7 @@ ME,X8D8KHW7PLM6,OGUNQUIT SEWER DISTRICT,Ogunquit,2025,2025-12-GSAFAC-0000429781,
 ME,HJNJDD2MLBN6,"Town of Fryeburg, Maine",Fryeburg,2025,2025-06-GSAFAC-0000416849,2025-06-30,2026-05-26,2083758,17,Moderate,0,0,0,17,57,0,0,late;prior_findings_reported;not_low_risk_auditee
 ME,E7A4NLUVMGA5,Town of Hermon,Hermon,2025,2025-06-GSAFAC-0000414004,2025-06-30,2026-03-31,1566033,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 ME,RNAGQFG3L8U6,"Town of Wiscasset, Maine",Wiscasset,2025,2025-06-GSAFAC-0000414120,2025-06-30,2026-03-31,1460270,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
+ME,FZFKK2C5EL32,BOOTHBAY HARBOR SEWER DISTRICT,Boothbay Harbor,2025,2025-12-GSAFAC-0000439672,2025-12-31,2026-12-23,1166424,17,Moderate,0,0,0,17,84,1,0,late;prior_findings_reported;not_low_risk_auditee
 ME,F3XMKULS4FV3,REGIONAL SCHOOL UNIT NO. 22,Hampden,2025,2025-06-GSAFAC-0000395199,2025-06-30,2026-03-12,2273637,16,Moderate,0,6,5,5,0,1,0,fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported
 ME,THABJVNELJ35,Regional School Unit 29,Houlton,2025,2025-06-GSAFAC-0000407293,2025-06-30,2026-03-09,3084343,15,Moderate,0,0,6,9,0,6,0,program_modified_opinion;prior_findings_reported;not_low_risk_auditee
 ME,FW2NJGPNJPM1,Regional School Unit 34,Old Town,2025,2025-06-GSAFAC-0000391334,2025-06-30,2026-01-20,2121644,15,Moderate,0,6,0,9,0,1,0,fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
@@ -6667,6 +6692,7 @@ ME,F844GM787KC1,TOWN OF KITTERY TOWN HALL,Kittery,2025,2025-06-GSAFAC-0000419024
 ME,S48GFJHZ42P3,Deer Isle - Stonington CSD,Deer Isle,2025,2025-06-GSAFAC-0000413388,2025-06-30,2026-03-31,1291685,13,Low,0,0,0,13,1,0,0,late;prior_findings_reported
 ME,KT6FNN1GPFC6,Town of Bar Harbor,Bar Harbor,2025,2025-06-GSAFAC-0000414317,2025-06-30,2026-03-31,1023682,13,Low,0,0,0,13,1,0,0,late;prior_findings_reported
 ME,RB6ZQGQKKHW5,MAINE SCHOOL ADMINISTRATIVE DISTRICT NO. 4,Guilford,2025,2025-06-GSAFAC-0000410468,2025-06-30,2026-03-31,959740,13,Low,0,0,0,13,1,0,0,late;prior_findings_reported
+ME,FELDVXYBJUA1,GREENFIELD HOUSING AUTHORITY,Greenfield,2025,2025-03-GSAFAC-0000392852,2025-03-31,2025-12-22,4550977,12,Low,7,0,0,5,0,0,0,fs_opinion_qualified;prior_findings_reported
 ME,FKVLA2NFPN66,NORTHERN NEW ENGLAND PASSENGER RAIL AUTHORITY,Portland,2025,2025-06-GSAFAC-0000407901,2025-06-30,2026-03-16,38183612,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 ME,ZL3UKD4SMVU3,REGIONAL SCHOOL UNIT NO. 26,Orono,2025,2025-06-GSAFAC-0000391974,2025-06-30,2026-02-05,1174048,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 ME,FMFKLHS1WU63,BRUNSWICK & TOPSHAM WATER DISTRICT,Topsham,2025,2025-12-GSAFAC-0000425400,2025-12-31,2026-08-03,13762529,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -6745,6 +6771,7 @@ MI,HZ4EUKDD7AB4,Oakland County,Waterford,2025,2025-09-GSAFAC-0000418869,2025-09-
 MI,GKAAQLM1RJW1,City of Caseville,Caseville,2025,2025-06-GSAFAC-0000392695,2025-06-30,2025-12-17,2104631,43,Elevated,0,25,9,9,0,9,6,fs_material_weakness;fs_significant_deficiency;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 MI,EBFJFD2HXD79,"CHARTER COUNTY OF WAYNE, MICHIGAN",Detroit,2025,2025-09-GSAFAC-0000412858,2025-09-30,2026-06-01,106068927,42,Elevated,0,19,14,9,0,8,4,fs_material_weakness;program_material_weakness;fs_material_noncompliance;repeat_finding;prior_findings_reported;not_low_risk_auditee
 MI,RAAPKJBKEGE8,CHARTER TOWNSHIP OF REDFORD,Redford Township,2025,2025-03-GSAFAC-0000428109,2025-03-31,2026-10-01,5885526,40,Elevated,0,19,0,21,274,6,0,fs_material_weakness;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+MI,G2XMHBJCHKX5,CITY OF FLINT,Flint,2025,2025-06-GSAFAC-0000433808,2025-06-30,2026-12-21,45544469,39,Elevated,0,15,3,21,266,5,1,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MI,GL6FPGJ7MM26,City of Port Huron,Port Huron,2025,2025-06-GSAFAC-0000413239,2025-06-30,2026-03-31,4712031,39,Elevated,0,19,3,17,1,4,1,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MI,HV2ALQ8NDTH2,Eaton County,Charlotte,2025,2025-09-GSAFAC-0000407560,2025-09-30,2026-03-31,4229047,39,Elevated,0,19,11,9,0,2,0,fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;prior_findings_reported;not_low_risk_auditee
 MI,PVLPD7ZJZ8F5,Village of Beverly Hills,Beverly Hills,2025,2025-06-GSAFAC-0000396074,2025-06-30,2026-01-09,1102121,39,Elevated,0,19,11,9,0,2,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;prior_findings_reported;not_low_risk_auditee
@@ -7068,11 +7095,11 @@ MI,QADWUDSK31A6,"CITY OF TAYLOR, MICHIGAN",Taylor,2025,2025-06-GSAFAC-0000389660
 MI,XYM7ALMZVAZ6,KEYS Grace Academy,Madison Heights,2025,2025-06-GSAFAC-0000404408,2025-06-30,2026-02-27,5181287,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,Q435QVKS6VS3,Alpena Public Schools,Alpena,2025,2025-06-GSAFAC-0000392955,2025-06-30,2025-12-19,5015928,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,MSJQGPC8SDF1,HEALTH WEST LLC,Muskegon,2025,2025-09-GSAFAC-0000423117,2025-09-30,2026-06-30,4725125,9,Low,0,0,0,9,0,3,0,prior_findings_reported;not_low_risk_auditee
+MI,DGF6ZLW7VFK4,Niles Community Schools,Niles,2025,2025-06-GSAFAC-0000438888,2025-06-30,2025-12-17,4722376,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,XBSEJQ3WRLZ9,COMMUNITY MENTAL HEALTH AUTHORITY OF CLINTON EATON AND INGHAM COUNTIES,Lansing,2025,2025-09-GSAFAC-0000413956,2025-09-30,2026-04-01,4614785,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,C4F2YXM1UDU4,CENTRAL MICHIGAN DISTRICT HEALTH DEPARTMENT,Mt Pleasant,2025,2025-09-GSAFAC-0000407544,2025-09-30,2026-04-03,4560916,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,G4WEMMHF1WM5,GENESEE HEALTH SYSTEM,Flint,2025,2025-09-GSAFAC-0000422024,2025-09-30,2026-06-24,4424457,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,L7C5YALJF9N4,LAPEER COMMUNITY SCHOOLS OF LAPEER COUNTY,Lapeer,2025,2025-06-GSAFAC-0000389649,2025-06-30,2025-12-19,4419617,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
-MI,DGF6ZLW7VFK4,Niles Community Schools,Niles,2025,2025-06-GSAFAC-0000391732,2025-06-30,2025-12-17,4416597,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,JJKMNNM6FXQ4,SAGINAW TRANSIT AUTHORITY REGIONAL SERVICES,Saginaw,2025,2025-09-GSAFAC-0000409992,2025-09-30,2026-03-23,4237013,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,EURJNGF199U7,The School District of the City of Harper Woods,Harper Woods,2025,2025-06-GSAFAC-0000390518,2025-06-30,2025-12-18,4086887,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 MI,L99VNCWLN7L8,ROAD COMMISSION FOR OAKLAND COUNTY,Beverly Hills,2025,2025-09-GSAFAC-0000401990,2025-09-30,2026-03-09,4067842,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -8097,6 +8124,7 @@ MO,RGVLB9EFK5K5,"Housing Authority of the City of Chillicothe, Missouri",Chillic
 MO,FALLGKD2VA41,"City of Lawrence, Kansas",Lawrence,2025,2025-12-GSAFAC-0000415567,2025-12-31,2026-07-29,9986854,28,Moderate,0,19,0,9,0,3,0,fs_material_weakness;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 MO,C6SERPNSPYU4,REYNOLDS COUNTY COURT HOUSE,Centerville,2025,2025-12-GSAFAC-0000432719,2025-12-31,2026-10-16,2259922,28,Moderate,0,6,5,17,16,0,0,fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 MO,CD41AJJDR4P7,COUNTY OF OSAGE,Linn,2025,2025-12-GSAFAC-0000433444,2025-12-31,2026-11-09,2073758,28,Moderate,0,6,5,17,40,0,0,fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
+MO,MVQHM9HPA7C1,"City of Monett, Missouri",Monett,2025,2025-03-GSAFAC-0000412010,2025-03-31,2026-03-27,1554152,28,Moderate,0,15,0,13,86,0,0,fs_material_weakness;late;prior_findings_reported
 MO,VJDFTGJ9FLM4,CITY OF BELTON,Belton,2025,2025-05-GSAFAC-0000418457,2025-03-31,2026-05-21,3418505,27,Moderate,0,6,0,21,141,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 MO,KGKUZ9GQR2U8,"CHILLICOTHE, CITY OF",Chillicothe,2025,2025-03-GSAFAC-0000418100,2025-03-31,2026-05-20,2424981,27,Moderate,0,6,0,21,140,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 MO,MYCEK8LNJTN3,CHILLICOTHE RII SCHOOL DISTRICT,Chillicothe,2025,2025-06-GSAFAC-0000430179,2025-06-30,2026-09-28,2197021,27,Moderate,0,6,0,21,182,2,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
@@ -8499,7 +8527,6 @@ MO,KDDGBN6SMLB1,Little River County Housing Authority,Foreman,2025,2025-06-GSAFA
 MO,J3GLE3NKC443,Maryville Housing Authority,Maryville,2025,2025-06-GSAFAC-0000390420,2025-06-30,2026-02-02,1116324,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MO,XKCEBXWMKT85,City of Creve Coeur,Creve Coeur,2025,2025-06-GSAFAC-0000389501,2025-06-30,2025-12-10,1099633,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MO,JAEHLAPH2DN9,MOUNTAIN GROVE HOUSING AUTHORITY,Mountain Grove,2025,2025-09-GSAFAC-0000419885,2025-09-30,2026-06-02,1097657,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-MO,D7AEVFC13LW6,Housing Authority of the City of Tell City,Tell City,2025,2025-06-GSAFAC-0000387399,2025-06-30,2025-11-12,933456,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MO,E6WSRCJE9S15,Shelby County Housing Authority,Shelbyville,2025,2025-06-GSAFAC-0000399781,2025-06-30,2026-01-26,888363,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 MS,EYARMZ9FZ5E3,FORREST COUNTY MISSISSIPPI,Hattiesburg,2025,2025-09-GSAFAC-0000433172,2025-09-30,2026-11-05,7505172,71,High,25,25,0,21,128,1,0,going_concern;fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_significant_deficiency;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 MS,DNM6FXQHHLF5,VICKSBURG WARREN SCHOOL DISTRICT,Vicksburg,2025,2025-06-GSAFAC-0000434810,2025-06-30,2026-11-24,22507013,56,High,0,21,14,21,239,12,8,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
@@ -8511,6 +8538,7 @@ MS,CERMR2BT6RG4,COUNTY OF LEE,Tupelo,2025,2025-09-GSAFAC-0000434275,2025-09-30,2
 MS,D8BRJ3P1D1L8,SUNFLOWER COUNTY BOARD OF SUPERVISORS INC,Madison,2025,2025-09-GSAFAC-0000433142,2025-09-30,2026-10-26,2939787,46,Elevated,10,15,0,21,118,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 MS,VJ9PGKFNG5W4,HUMPHREYS COUNTY SCHOOL DISTRICT,Belzoni,2025,2025-06-GSAFAC-0000427552,2025-06-30,2026-08-28,9130074,45,Elevated,0,19,5,21,151,1,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 MS,JUG9XRSNT1S5,YAZOO COUNTY SCHOOL DISTRICT,Yazoo City,2025,2025-06-GSAFAC-0000427542,2025-06-30,2026-08-28,4486045,45,Elevated,0,19,5,21,151,1,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
+MS,C3KECJ5PE8N3,CITY OF NATCHEZ,Natchez,2025,2025-09-GSAFAC-0000439391,2025-09-30,2026-12-18,3605929,43,Elevated,0,19,3,21,171,1,1,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MS,SS9GC6TFCJ69,CITY OF BELMONT,Belmont,2025,2025-09-GSAFAC-0000430497,2025-09-30,2026-09-25,2006749,43,Elevated,0,21,5,17,87,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 MS,P9EYUNNXRRK3,COUNTY OF YAZOO,Yazoo City,2025,2025-09-GSAFAC-0000434148,2025-09-30,2026-11-10,1961085,43,Elevated,7,15,0,21,133,0,0,fs_opinion_qualified;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 MS,EJFYLRLJA9L4,CITY OF GUNTOWN,Guntown,2025,2025-09-GSAFAC-0000425364,2025-09-30,2026-08-04,1657289,43,Elevated,0,21,5,17,35,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
@@ -8531,6 +8559,7 @@ MS,EDQ2TQKDD9H7,CITY OF GREENWOOD,Greenwood,2025,2025-09-GSAFAC-0000423260,2025-
 MS,L6MKYQR8ABJ8,CITY OF PEARL,Pearl,2025,2025-09-GSAFAC-0000422740,2025-09-30,2026-06-30,6047135,31,Moderate,7,15,0,9,0,0,0,fs_opinion_qualified;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
 MS,JQCUTRXNZ1H4,Mississippi Regional Housing Authority No. 5,Newton,2025,2025-06-GSAFAC-0000409475,2025-06-30,2026-03-25,19494366,28,Moderate,0,19,0,9,0,2,0,fs_material_weakness;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 MS,JCATHV3DMK34,WESTERN LINE SCHOOL DISTRICT,Avon,2025,2025-06-GSAFAC-0000423284,2025-06-30,2026-07-02,7412409,27,Moderate,0,6,0,21,94,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+MS,CUNXLA6H5TK3,CLAIBORNE COUNTY SCHOOL DISTRICT,Port Gibson,2025,2025-06-GSAFAC-0000439739,2025-06-30,2026-12-18,5789555,27,Moderate,0,6,0,21,263,1,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 MS,GU1EP4L8ZEQ6,CITY OF HERNANDO,Hernando,2025,2025-09-GSAFAC-0000432939,2025-09-30,2026-10-21,4181033,27,Moderate,0,6,0,21,113,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 MS,Z24JJZK5FC24,"The Housing Authority of the City of Canton, Mississippi",Canton,2025,2025-06-GSAFAC-0000409452,2025-06-30,2026-03-31,1064722,26,Moderate,0,6,3,17,1,1,1,fs_significant_deficiency;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 MS,GM3LQHN82DC4,SOUTH DELTA REGIONAL HOUSING AUTHORITY,Leland,2025,2025-12-GSAFAC-0000425689,2025-12-31,2026-09-28,15303974,24,Moderate,0,15,0,9,0,0,0,fs_material_weakness;prior_findings_reported;not_low_risk_auditee
@@ -8550,10 +8579,12 @@ MS,KLGRGYE8QG83,NETTLETON SCHOOL DISTRICT,Nettleton,2025,2025-06-GSAFAC-00004240
 MS,HPEXNNG5HX94,OXFORD SCHOOL DISTRICT,Oxford,2025,2025-06-GSAFAC-0000423258,2025-06-30,2026-07-07,5212123,21,Moderate,0,0,0,21,99,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,J1QDR9KK82L3,WALTHALL COUNTY SCHOOL DISTRICT,Tylertown,2025,2025-06-GSAFAC-0000424483,2025-06-30,2026-07-20,4974874,21,Moderate,0,0,0,21,112,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,LGKJQBMDM5V9,MARION COUNTY SCHOOL DISTRICT,Columbia,2025,2025-06-GSAFAC-0000432630,2025-06-30,2026-10-27,4841340,21,Moderate,0,0,0,21,211,0,0,late;prior_findings_reported;not_low_risk_auditee
+MS,NLRNAK2LTHY6,ADAMS COUNTY MS,Natchez,2025,2025-09-GSAFAC-0000435605,2025-09-30,2026-12-17,4672789,21,Moderate,0,0,0,21,170,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,DEPBSK3KVLJ4,ALCORN SCHOOL DISTRICT,Corinth,2025,2025-06-GSAFAC-0000426548,2025-06-30,2026-08-17,4299803,21,Moderate,0,0,0,21,140,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,QMG4ZGXNWTM8,LAFAYETTE CO SCHOOL DISTRICT,Oxford,2025,2025-06-GSAFAC-0000428371,2025-06-30,2026-09-14,3388724,21,Moderate,0,0,0,21,168,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,V72GN46NXHK5,OKTIBBEHA COUNTY HOSPITAL,Starkville,2025,2025-09-GSAFAC-0000433497,2025-09-30,2026-10-29,2955416,21,Moderate,0,0,0,21,121,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,Q9TPH6H96KD3,PHILADELPHIA PUBLIC SCHOOL DISTRICT,Philadelphia,2025,2025-06-GSAFAC-0000424643,2025-06-30,2026-07-23,2826566,21,Moderate,0,0,0,21,115,0,0,late;prior_findings_reported;not_low_risk_auditee
+MS,LMCWJ3XFUF25,Lafayette County Board of Supervisors,Oxford,2025,2025-09-GSAFAC-0000440877,2025-09-30,2026-12-23,2410764,21,Moderate,0,0,0,21,176,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,KXE4FWPCQP68,TUNICA COUNTY ADMINISTRATORS DEPT.,Madison,2025,2025-09-GSAFAC-0000435257,2025-09-30,2026-11-25,1705884,21,Moderate,0,0,0,21,148,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,MT12JSNN1TB8,TUNICA COUNTY TOURISM COMMISSION,Madison,2025,2025-09-GSAFAC-0000431940,2025-09-30,2026-10-07,1272269,21,Moderate,0,0,0,21,99,0,0,late;prior_findings_reported;not_low_risk_auditee
 MS,EJ4CBWY4CKZ4,MARION COUNTY BOARD OF SUPERVISORS,Columbia,2025,2025-09-GSAFAC-0000421955,2025-09-30,2026-06-24,1239611,19,Moderate,10,0,0,9,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported;not_low_risk_auditee
@@ -9244,7 +9275,6 @@ NC,PE8KECJWNJW6,CLINTON CITY SCHOOLS,Clinton,2025,2025-06-GSAFAC-0000401518,2025
 NC,X7B4LX1QQMX6,Watauga County,Boone,2025,2025-06-GSAFAC-0000408073,2025-06-30,2026-03-12,7099989,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,L6YMW8MBEU23,Cape Fear Council of Governments,Wilmington,2025,2025-06-GSAFAC-0000397959,2025-06-30,2026-01-16,6805021,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,NB5TW952NCZ3,"Gaston Community Action, Inc.",Gastonia,2025,2025-06-GSAFAC-0000400367,2025-06-30,2026-01-27,6764268,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-NC,CMK3AAYK13D7,ASHEBORO HOUSING AUTHORITY,Asheboro,2025,2025-03-GSAFAC-0000389079,2025-03-31,2025-12-16,6715437,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,Y495KL7GWPU1,WASHINGTON COUNTY BOARD OF EDUCATION,Plymouth,2025,2025-06-GSAFAC-0000387809,2025-06-30,2025-12-28,6025158,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,SL4SEKUJMSP8,NORTHAMPTON COUNTY BOARD OF EDUCATION,Jackson,2025,2025-06-GSAFAC-0000378318,2025-06-30,2025-12-29,5916353,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,EGNJUUBUC2N3,ASHE COUNTY BOARD OF EDUCATION,Jefferson,2025,2025-06-GSAFAC-0000391314,2025-06-30,2025-12-12,5759024,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -9328,15 +9358,19 @@ NC,DX5YFK84S534,American Leadership Academy - Johnston,Clayton,2025,2025-06-GSAF
 NC,KD1AAMFHS4N6,"United Way of Pitt County, Inc.",Greenville,2025,2025-06-GSAFAC-0000407417,2025-06-30,2026-03-24,771827,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NC,KF8EKNFS1CJ6,Z.E.C.A. School of the Arts,Jacksonville,2025,2025-06-GSAFAC-0000403527,2025-06-30,2026-03-09,771572,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 ND,CM3NZMDUSML7,BELCOURT PUBLIC SCHOOL DISTRICT NO. 7,Belcourt,2025,2025-06-GSAFAC-0000411055,2025-06-30,2026-03-31,23892962,61,High,0,19,25,17,1,8,8,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+ND,YMSYL29LK3J7,BURLEIGH COUNTY HOUSING AUTHORITY,Bismarck,2025,2025-12-GSAFAC-0000438423,2025-12-31,2026-12-22,9083537,48,Elevated,10,21,0,17,83,7,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 ND,HWB3KCJNF8V1,SOUTH EAST EDUCATION COOPERATIVE,Fargo,2025,2025-06-GSAFAC-0000425318,2025-06-30,2026-07-30,3238850,42,Elevated,0,21,0,21,122,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 ND,ZC1WBDBL8YH1,BISMARCK RURAL FIRE PROTECTION DISTRICT,Bismarck,2025,2025-12-GSAFAC-0000433550,2025-12-31,2026-11-02,1821300,42,Elevated,0,19,6,17,33,3,2,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+ND,J2RGKWYAJXK3,CITY OF MAYVILLE,Mayville,2025,2025-12-GSAFAC-0000436549,2025-12-31,2026-12-22,2841589,41,Elevated,0,15,9,17,83,4,4,fs_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 ND,GFUCVGK3GB54,VALLEY CITY PUBLIC SCHOOL,Valley City,2025,2025-06-GSAFAC-0000433653,2025-06-30,2026-11-23,1352305,40,Elevated,0,10,9,21,238,5,5,fs_significant_deficiency;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 ND,JRKMX3MKEAB1,INDEPENDENT SCHOOL DISTRICT #682 ROSEAU,Roseau,2025,2025-06-GSAFAC-0000391109,2025-06-30,2026-01-06,1003383,39,Elevated,0,21,9,9,0,3,3,fs_material_weakness;fs_significant_deficiency;repeat_finding;prior_findings_reported;not_low_risk_auditee
 ND,S5JQJEMM44K8,SOLEN PUBLIC SCHOOL DISTRICT NO. 3,Solen,2025,2025-06-GSAFAC-0000397071,2025-06-30,2026-01-27,4071229,38,Elevated,0,19,10,9,0,1,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;questioned_costs;prior_findings_reported;not_low_risk_auditee
+ND,E9JMX5VMXNQ8,Mountrail County,Stanley,2025,2025-12-GSAFAC-0000436136,2025-12-31,2026-12-23,2062880,38,Elevated,0,21,0,17,84,0,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 ND,GDAPQGM4KLK1,SOUTH VALLEY SPECIAL EDUCATION UNIT,Hankinson,2025,2025-06-GSAFAC-0000425289,2025-06-30,2026-07-30,795366,36,Elevated,0,15,0,21,122,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 ND,DQ3CXXP3RBS1,CITY OF JAMESTOWN,Jamestown,2025,2025-12-GSAFAC-0000431466,2025-12-31,2026-09-30,5083846,35,Elevated,7,19,0,9,0,2,0,fs_opinion_qualified;fs_material_weakness;program_material_weakness;prior_findings_reported;not_low_risk_auditee
 ND,LA2LULFD6249,Northern Cass Public School District #97,Hunter,2025,2025-06-GSAFAC-0000393006,2025-06-30,2025-12-19,806896,34,Moderate,0,19,6,9,0,2,0,fs_material_weakness;program_material_weakness;program_modified_opinion;prior_findings_reported;not_low_risk_auditee
 ND,CW3WNLE7BVH7,SIOUX FALLS HOUSING & REDEVELOPMENT COMMISSION,Sioux Falls,2025,2025-09-GSAFAC-0000417201,2025-09-30,2026-05-12,16663210,33,Moderate,0,15,9,9,0,6,6,fs_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
+ND,TMQBNH7BKQM8,WHITE SHIELD SCHOOL DISTRICT,Roseglen,2025,2025-06-GSAFAC-0000439729,2025-06-30,2026-12-21,5257008,32,Moderate,0,6,5,21,266,0,0,fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 ND,LKYNJXHG9JB5,ST. JOHN PUBLIC SCHOOL DISTRICT NO. 3,St John,2025,2025-06-GSAFAC-0000410426,2025-06-30,2026-03-31,5139299,32,Moderate,0,15,0,17,1,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 ND,N5QAN798WG81,Las Animas County School District RE-1,Trinidad,2025,2025-06-GSAFAC-0000410353,2025-06-30,2026-03-31,1356811,32,Moderate,0,15,0,17,1,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 ND,LJQKW9UEGNL6,CITY OF WILLISTON,Williston,2025,2025-12-GSAFAC-0000430766,2025-12-31,2026-09-30,110003118,31,Moderate,7,15,0,9,0,6,0,fs_opinion_qualified;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
@@ -9451,7 +9485,6 @@ NE,JYSLBR4BEKM8,NORTHEAST NEBRASKA PUBLIC HEALTH DEPARTMENT,Wayne,2025,2025-06-G
 NE,FXNLEKA5CUY4,GORDON-RUSHVILLE PUBLIC SCHOOLS,Gordon,2025,2025-08-GSAFAC-0000401393,2025-08-31,2026-02-10,1121208,37,Elevated,0,19,9,9,0,8,8,fs_material_weakness;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NE,N2JJXUTVFUW3,BOX BUTTE GENERAL HOSPITAL,Alliance,2025,2025-06-GSAFAC-0000413542,2025-06-30,2026-03-30,25225696,36,Elevated,0,19,8,9,0,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NE,LMLLW6RD32Y9,"Low Rent Housing Agency of Knoxville, Iowa",Knoxville,2025,2025-03-GSAFAC-0000386687,2025-03-31,2025-11-03,1578611,36,Elevated,0,19,8,9,0,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;repeat_finding;prior_findings_reported;not_low_risk_auditee
-NE,HES3JS8VPXS5,Housing Authority of the County of Contra Costa,Martinez,2025,2025-03-GSAFAC-0000394190,2025-03-31,2025-12-22,247246921,35,Elevated,0,4,22,9,0,2,2,program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NE,JK4NBXNN6M37,UMONHON NATION PUBLIC SCHOOLS DISTRICT #16,Macy,2025,2025-08-GSAFAC-0000405742,2025-08-31,2026-02-26,12625219,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 NE,ZKDTGLN4PEK9,Perkins County Hospital District,Grant,2025,2025-06-GSAFAC-0000395632,2025-06-30,2026-01-14,12096917,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 NE,EPFUZCJD2AN5,COLUMBUS PUBLIC SCHOOLS DISTRICT NO. 1,Columbus,2025,2025-08-GSAFAC-0000405334,2025-08-31,2026-03-06,4752997,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
@@ -9515,7 +9548,6 @@ NE,KKVKUUCK9297,PLATTSMOUTH AIRPORT AUTHORITY,Plattsmouth,2025,2025-07-GSAFAC-00
 NE,FR3WB9VNLFM3,WAYNE COUNTY SCHOOL DISTRICT,Wayne,2025,2025-08-GSAFAC-0000420145,2025-08-31,2026-06-03,751113,23,Moderate,0,6,0,17,3,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 NE,W9R5G9SWGXW5,KEARNEY PUBLIC SCHOOLS,Kearney,2025,2025-08-GSAFAC-0000395927,2025-08-31,2026-01-06,6070043,22,Moderate,0,10,3,9,0,1,1,fs_significant_deficiency;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NE,MGM5UU61CBV5,Loup Basin Public Health Department,Burwell,2025,2025-06-GSAFAC-0000395764,2025-06-30,2026-01-02,1616666,22,Moderate,7,6,0,9,0,0,0,fs_opinion_qualified;fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
-NE,WLQRZZJLQJG6,Housing Authority of Bergen County,Hackensack,2025,2025-03-GSAFAC-0000394194,2025-03-31,2026-12-07,72353545,21,Moderate,0,0,0,21,341,0,0,late;prior_findings_reported;not_low_risk_auditee
 NE,UGZQEBATAKU3,CITY OF OMAHA,Omaha,2025,2025-12-GSAFAC-0000431013,2025-12-31,2026-09-30,68126308,20,Moderate,0,15,0,5,0,0,0,fs_material_weakness;prior_findings_reported
 NE,G25TYS3GVPH5,SOUTH SIOUX CITY COMMUNITY SCHOOLS DISTRICT #11,South Sioux City,2025,2025-08-GSAFAC-0000392101,2025-08-31,2025-12-22,5352441,20,Moderate,0,6,5,9,0,3,0,fs_significant_deficiency;questioned_costs;prior_findings_reported;not_low_risk_auditee
 NE,RQY3ALBKSME5,Northeast Nebraska Economic Development District,Norfolk,2025,2025-06-GSAFAC-0000403326,2025-06-30,2026-02-13,2481328,20,Moderate,0,15,0,5,0,1,0,fs_material_weakness;prior_findings_reported
@@ -9739,6 +9771,7 @@ NJ,SJTMMSKN5M99,HOUSING AUTHORITY OF CITY OF NEWARK,Newark,2025,2025-12-GSAFAC-0
 NJ,JNXMP25DKNN4,Housing Authority of the City of Jersey City,Jersey City,2025,2025-03-GSAFAC-0000395209,2025-03-31,2025-12-30,112111577,51,Elevated,7,19,16,9,0,6,0,fs_opinion_qualified;fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;prior_findings_reported;not_low_risk_auditee
 NJ,PP85HSASF989,ENGLEWOOD CITY SCHOOL DISTRICT,Englewood,2025,2025-06-GSAFAC-0000420647,2025-06-30,2026-06-17,5571541,49,Elevated,0,21,11,17,79,2,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;program_modified_opinion;late;prior_findings_reported;not_low_risk_auditee
 NJ,ZFX1V99ZNG31,Camden County Technical Schools,Sicklerville,2025,2025-06-GSAFAC-0000410581,2025-06-30,2026-03-31,4322363,48,Elevated,7,4,20,17,1,6,4,fs_opinion_qualified;program_material_weakness;program_modified_opinion;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
+NJ,TL8GNEUJJ1K4,COUNTY OF DELAWARE,Media,2025,2025-12-GSAFAC-0000437992,2025-12-31,2026-12-21,58715613,45,Elevated,0,19,9,17,82,6,3,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 NJ,LY5NP75JK629,HUDSON COUNTY SCHOOLS OF TECHNOLOGY,Secaucus,2025,2025-06-GSAFAC-0000398763,2025-06-30,2026-02-11,5983495,45,Elevated,0,25,11,9,0,2,2,fs_material_weakness;fs_significant_deficiency;program_material_weakness;fs_material_noncompliance;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NJ,TC58CHBKTAM1,BOROUGH OF GLEN ROCK,Glen Rock,2025,2025-12-GSAFAC-0000434569,2025-12-31,2026-11-20,2340583,42,Elevated,10,15,0,17,51,0,0,fs_opinion_disclaimer_or_adverse;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 NJ,N5RJE1F4KDV9,Lakewood Township School District,Lakewood,2025,2024-12-GSAFAC-0000389999,2025-06-30,2026-01-20,67226667,40,Elevated,15,15,5,5,0,0,0,going_concern;fs_material_weakness;fs_material_noncompliance;prior_findings_reported
@@ -9777,6 +9810,7 @@ NJ,HWYGHH3BUWK5,KENILWORTH SCHOOL DISTRICT,Kenilworth,2025,2025-06-GSAFAC-000042
 NJ,WNT5CG4AEF79,Gloucester County Division of Social Services,Sewell,2025,2025-12-GSAFAC-0000429867,2025-12-31,2026-09-29,16525904,22,Moderate,10,0,3,9,0,1,1,fs_opinion_disclaimer_or_adverse;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NJ,F6K9MFLG4MH6,HOUSING AUTHORITY OF THE TOWNSHIP OF NEPTUNE,Neptune,2025,2025-09-GSAFAC-0000422815,2025-09-30,2026-06-30,6889737,22,Moderate,7,0,6,9,0,2,2,fs_opinion_qualified;repeat_finding;prior_findings_reported;not_low_risk_auditee
 NJ,YSDEAMW97MS5,Township of Deptford School District,Deptford,2025,2025-06-GSAFAC-0000415037,2025-06-30,2026-04-20,3716847,22,Moderate,0,0,5,17,21,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
+NJ,WLQRZZJLQJG6,Housing Authority of Bergen County,Hackensack,2025,2025-03-GSAFAC-0000394194,2025-03-31,2026-12-07,72353545,21,Moderate,0,0,0,21,341,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,KSNJH1KTZC77,City of Elizabeth,Elizabeth,2025,2025-06-GSAFAC-0000416425,2025-06-30,2026-07-07,24829945,21,Moderate,0,0,0,21,99,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,KPNJM1JNXKM4,THE GLOUCESTER COUNTY UTILITIES AUTHORITY,West Deptford,2025,2025-10-GSAFAC-0000433850,2025-10-31,2026-11-18,6816663,21,Moderate,0,0,0,21,110,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,SGRSVSBDF2D3,TWO RIVERS WATER RECLAMATION AUTHORITY,Monmouth Beach,2025,2025-10-GSAFAC-0000434707,2025-10-31,2026-11-19,4344666,21,Moderate,0,0,0,21,111,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -9802,6 +9836,7 @@ NJ,JPNEAUFXSJS9,FREE PUBLIC LIBRARY OF THE BOROUGH OF FORT LEE,Fort Lee,2025,202
 NJ,YBAVM1E81TG8,RUNNEMEDE BOROUGH OF,Runnemede,2025,2025-12-GSAFAC-0000423974,2025-12-31,2026-08-20,1035546,19,Moderate,10,0,0,9,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported;not_low_risk_auditee
 NJ,R98XZG86DMZ8,MILLVILLE PUBLIC CHARTER SCHOOL,Millville,2025,2025-06-GSAFAC-0000405936,2025-06-30,2026-02-27,1005234,19,Moderate,0,0,14,5,0,3,3,fs_material_noncompliance;repeat_finding;prior_findings_reported
 NJ,F737MVND9HC3,Global Leadership Academy Charter School Southwest at Huey,Philadelphia,2025,2025-06-GSAFAC-0000408129,2025-06-30,2026-03-31,1214375,18,Moderate,0,0,5,13,1,0,0,fs_material_noncompliance;late;prior_findings_reported
+NJ,HV5PH5DNJN27,OCEAN COUNTY UTILITIES AUTHORITY,Bayville,2025,2025-12-GSAFAC-0000436275,2025-12-31,2026-12-21,9665321,17,Moderate,0,0,0,17,82,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,KZQNB4LKN6C8,BAYSHORE REGIONAL SEWERAGE AUT,Union Beach,2025,2025-12-GSAFAC-0000433008,2025-12-31,2026-10-27,7203044,17,Moderate,0,0,0,17,27,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,WN9ACYCXR1E3,TOWNSHIP OF FRANKLIN,Somerset,2025,2025-12-GSAFAC-0000432425,2025-12-31,2026-10-19,6838850,17,Moderate,0,0,0,17,19,0,0,late;prior_findings_reported;not_low_risk_auditee
 NJ,J8EBGAKNBPL6,Housing Authority of Pleasantville,Pleasantville,2025,2025-03-GSAFAC-0000400539,2025-03-31,2026-01-27,4130710,17,Moderate,0,0,0,17,27,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -10888,7 +10923,6 @@ NY,CMYLBKQZJ6H7,Rensselaer City School District,Rensselaer,2025,2025-06-GSAFAC-0
 NY,LHLKWJQJE295,Jamesville-Dewitt Central School District,Dewitt,2025,2025-06-GSAFAC-0000389517,2025-06-30,2025-12-05,4287552,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,FKVGLJXQV4E1,FARMINGDALE UNION FREE SCHOOL DISTRICT,Farmingdale,2025,2025-06-GSAFAC-0000398767,2025-06-30,2026-01-16,4287045,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,MYZZKB8USRT3,WASHINGTONVILLE CENTRAL SCHOOL DISTRICT,Washingtonville,2025,2025-06-GSAFAC-0000387871,2025-06-30,2026-01-23,4280514,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-NY,H2K5E6A9ASV4,BRADFORD AREA SCHOOL DISTRICT,Bradford,2025,2025-06-GSAFAC-0000386798,2025-06-30,2026-01-05,4251752,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,MAV8PGJECF68,BOARD OF COOPERATIVE EDUCATIONAL SERVICES OF ROCKLAND COUNTY,West Nyack,2025,2025-06-GSAFAC-0000394051,2025-06-30,2026-01-13,4225319,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,EK4BNKJNJG27,ONTEORA CENTRAL SCHOOL DISTRICT,Boiceville,2025,2025-06-GSAFAC-0000385510,2025-06-30,2025-12-30,4171103,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,G8LEYJKNNAF7,BOARD OF COOPERATIVE EDUCATIONAL SERVICES FOR THE FIRST SUPERVISORY DISTRICT OF ERIE COUNTY,West Seneca,2025,2025-06-GSAFAC-0000385827,2025-06-30,2025-10-21,4104505,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -11175,15 +11209,18 @@ NY,WKXFPWL6N632,East Rockaway Union Free School District,East Rockaway,2025,2025
 NY,GGD4QRK2SME1,WEEDSPORT CENTRAL SCHOOL DISTRICT,Weedsport,2025,2025-06-GSAFAC-0000403306,2025-06-30,2026-02-18,754920,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,G49KN9KSNXC4,SPRINGS UNION FREE SCHOOL DISTRICT,East Hampton,2025,2025-06-GSAFAC-0000395114,2025-06-30,2026-01-06,753075,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 NY,G2M7LGBEKP52,Lisbon Central School District,Lisbon,2025,2025-06-GSAFAC-0000404905,2025-06-30,2026-03-25,752770,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+OH,S8VSX318MYB6,SO Consortium,Franklin Furnace,2025,2025-06-GSAFAC-0000435391,2025-06-30,2026-12-18,7094160,55,High,0,19,15,21,263,4,4,fs_material_weakness;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 OH,N2K9DR4SR1V4,Mapleton Local School District,Ashland,2025,2025-06-GSAFAC-0000406726,2025-06-30,2026-04-21,1077612,50,Elevated,0,19,14,17,22,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 OH,PEMNJ1GKBTH8,REYNOLDSBURG CITY SCHOOLS,Reynoldsburg,2025,2025-06-GSAFAC-0000421218,2025-06-30,2026-06-30,10942553,47,Elevated,0,21,5,21,92,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,V6G7QFJLVHV1,FAYETTE COUNTY COMMISSION,Fayetteville,2025,2025-06-GSAFAC-0000416799,2025-06-30,2026-04-29,6462603,47,Elevated,15,15,0,17,30,0,0,going_concern;fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,J9REPWGHTP26,New Boston Local School District,New Boston,2025,2025-06-GSAFAC-0000407890,2025-06-30,2026-03-31,1234183,47,Elevated,0,19,11,17,1,2,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;late;prior_findings_reported;not_low_risk_auditee
 OH,CJD7HAJLYB64,CLAY LOCAL SCHOOL DISTRICT,Portsmouth,2025,2025-06-GSAFAC-0000417479,2025-06-30,2026-06-10,824921,47,Elevated,0,19,11,17,72,2,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;late;prior_findings_reported;not_low_risk_auditee
 OH,YW8RVVLEL635,GREENE METROPOLITAN HOUSING AUTHORITY,Xenia,2025,2025-03-GSAFAC-0000426590,2025-03-31,2026-09-09,12248119,46,Elevated,0,19,6,21,252,1,0,fs_material_weakness;program_material_weakness;program_modified_opinion;late;prior_findings_reported;not_low_risk_auditee
+OH,W8VRBUZNWBV9,MAPLE HEIGHTS CITY SCHOOL DISTRICT,Maple Heights,2025,2025-06-GSAFAC-0000437581,2025-06-30,2026-12-22,9790341,46,Elevated,0,10,15,21,267,6,3,fs_significant_deficiency;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 OH,GDUAGFEWEBL9,Reading Community City School District,Reading,2025,2025-06-GSAFAC-0000404611,2025-06-30,2026-03-23,1717275,46,Elevated,15,21,5,5,0,0,0,going_concern;fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported
 OH,Y61NLLBNRVT5,ZANE TRACE LOCAL SCHOOL DISTRICT,Chillicothe,2025,2025-06-GSAFAC-0000412719,2025-06-30,2026-03-31,1698199,45,Elevated,0,19,9,17,1,2,1,fs_material_weakness;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 OH,EN3FKD6VTYK3,"ATHENS, COUNTY OF",Athens,2025,2025-12-GSAFAC-0000425010,2025-12-31,2026-07-29,19956802,44,Elevated,0,19,16,9,0,2,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;questioned_costs;prior_findings_reported;not_low_risk_auditee
+OH,XUDNS6FA3AX4,Hardin County,Kenton,2025,2025-12-GSAFAC-0000435815,2025-12-31,2026-12-23,8703674,44,Elevated,7,15,5,17,84,0,0,fs_opinion_qualified;fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,HNKSHU7JDY32,Windham Exempted Village School District,Windham,2025,2025-06-GSAFAC-0000410920,2025-06-30,2026-08-18,1340144,44,Elevated,10,4,9,21,141,1,1,fs_opinion_disclaimer_or_adverse;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 OH,UKWVKHAVP7N9,SPRINGFIELD METROPOLITAN HOUSING AUTHORITY,Springfield,2025,2025-09-GSAFAC-0000419225,2025-09-30,2026-05-28,11596822,43,Elevated,0,25,9,9,0,5,4,fs_material_weakness;fs_significant_deficiency;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 OH,GT52CELQJA68,COSHOCTON CITY SCHOOL DISTRICT,Coshocton,2025,2025-06-GSAFAC-0000409818,2025-06-30,2026-06-30,3104680,43,Elevated,0,21,5,17,92,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported
@@ -11202,6 +11239,7 @@ OH,QK6RL2B65C15,Woodmore Local School District,Elmore,2025,2025-06-GSAFAC-000040
 OH,VJHEGXNLSJS5,CITY OF PORTSMOUTH,Portsmouth,2025,2025-12-GSAFAC-0000429332,2025-12-31,2026-11-02,2885718,38,Elevated,0,19,6,13,33,3,0,fs_material_weakness;program_material_weakness;program_modified_opinion;late;prior_findings_reported
 OH,MHR6PWXJSZ24,EDUCATIONAL SERVICE CENTER OF CENTRAL OHIO,Columbus,2025,2025-06-GSAFAC-0000402284,2025-06-30,2026-03-31,18952257,37,Elevated,0,19,5,13,1,2,0,fs_material_weakness;program_material_weakness;fs_material_noncompliance;late;prior_findings_reported
 OH,LCCEABLRGGE7,Franklin County Public Health,Columbus,2025,2025-12-GSAFAC-0000433316,2025-12-31,2026-11-05,7071298,37,Elevated,0,15,5,17,36,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
+OH,FL9HAEHDSUP3,Public Health – Dayton and Montgomery County,Dayton,2025,2025-12-GSAFAC-0000433426,2025-12-31,2026-12-22,5816996,37,Elevated,0,15,5,17,83,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,KJ76X49DAKG4,HOWLAND LOCAL SCHOOL DISTRICT,Warren,2025,2025-06-GSAFAC-0000405505,2025-06-30,2026-05-19,2257565,37,Elevated,0,15,5,17,50,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,TUPRHE5J8TF8,Crestline Exempted Village School District,Crestline,2025,2025-06-GSAFAC-0000416985,2025-06-30,2026-05-21,1770438,37,Elevated,0,15,5,17,52,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,N2PYNWSA8ZK4,VILLAGE OF WEST LAFAYETTE,West Lafayette,2025,2025-12-GSAFAC-0000426611,2025-12-31,2026-12-15,1253986,37,Elevated,0,15,5,17,76,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
@@ -11213,6 +11251,7 @@ OH,R7KUL4A5VSY5,LIMA CITY SCHOOL DISTRICT,Lima,2025,2025-06-GSAFAC-0000424553,20
 OH,U6WLCDWP2RN1,SCIOTO VALLEY LOCAL SCHOOL DISTRICT,Piketon,2025,2025-06-GSAFAC-0000417605,2025-06-30,2026-06-29,6668345,36,Elevated,0,15,0,21,91,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,M1Z1BKNPMK97,Milford Exempted Village School District,Milford,2025,2025-06-GSAFAC-0000408877,2025-06-30,2026-12-09,5962253,36,Elevated,0,15,0,21,254,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,DGTNDNHRY3B3,ATHENS MEIGS EDUCATIONAL SERVICE CENTER,Chauncey,2025,2025-06-GSAFAC-0000432636,2025-06-30,2026-11-23,4806103,36,Elevated,0,15,0,21,238,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+OH,THKVYJR4W7J1,Eastern Alliance Council of Governments,Zanesville,2025,2025-06-GSAFAC-0000404440,2025-06-30,2026-12-23,1615500,36,Elevated,0,15,0,21,268,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,TJ1FJJVLF8K9,Maumee City School District,Maumee,2025,2025-06-GSAFAC-0000401787,2025-06-30,2026-02-04,2213251,35,Elevated,0,21,5,9,0,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;prior_findings_reported;not_low_risk_auditee
 OH,DBZ3BXMB3ES7,Bloom-Vernon Local School District,South Webster,2025,2025-06-GSAFAC-0000405433,2025-06-30,2026-03-30,976333,35,Elevated,0,19,11,5,0,4,0,fs_material_weakness;program_material_weakness;program_modified_opinion;questioned_costs;prior_findings_reported
 OH,KA1KRZ26KBP9,Wauseon Exempted Village School District,Wauseon,2025,2025-06-GSAFAC-0000401953,2025-06-30,2026-03-17,1567455,34,Moderate,10,4,11,9,0,3,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;fs_material_noncompliance;program_modified_opinion;prior_findings_reported;not_low_risk_auditee
@@ -11233,6 +11272,7 @@ OH,WMUUB94R5NY5,Eastland-Fairfield Career and Technicals Schools,Groveport,2025,
 OH,LQBGXX3QC8P6,MORGAN LOCAL SCHOOL DISTRICT,Mcconnelsville,2025,2025-06-GSAFAC-0000412634,2025-06-30,2026-10-30,2670006,32,Moderate,0,15,0,17,214,0,0,fs_material_weakness;late;prior_findings_reported
 OH,RAVXUFMC1ZM4,North Canton City School District,North Canton,2025,2025-06-GSAFAC-0000404606,2025-06-30,2026-05-26,2536134,32,Moderate,0,15,0,17,57,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,W4FCWCZ6N8J3,VILLAGE OF FAYETTE,Fayette,2025,2025-12-GSAFAC-0000425779,2025-12-31,2026-12-03,2426779,32,Moderate,0,15,0,17,64,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+OH,PB46XPGL5E76,VILLAGE OF WAYNE LAKES,Greenville,2025,2025-12-GSAFAC-0000425118,2025-12-31,2026-12-22,1710097,32,Moderate,0,15,0,17,83,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 OH,UJEGZYEZAX88,Greene County Educational Service Center,Yellow Springs,2025,2025-06-GSAFAC-0000414909,2025-06-30,2026-08-12,1547651,32,Moderate,0,15,0,17,135,0,0,fs_material_weakness;late;prior_findings_reported
 OH,M9MQG4LEZF15,Graham Local School District,St Paris,2025,2025-06-GSAFAC-0000399231,2025-06-30,2026-04-30,1371731,32,Moderate,10,0,5,17,31,0,0,fs_opinion_disclaimer_or_adverse;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,MTZCVS3C26H6,CITY OF WAUSEON,Wauseon,2025,2025-12-GSAFAC-0000425863,2025-12-31,2026-12-03,1187940,32,Moderate,0,15,0,17,64,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
@@ -11332,6 +11372,7 @@ OH,PA2ELZ3GZ9F4,Sidney City School District,Sidney,2025,2025-06-GSAFAC-000040918
 OH,MBNVZ1K7CG45,Southwest Licking Local School District,Pataskala,2025,2025-06-GSAFAC-0000416529,2025-06-30,2026-05-21,4234965,22,Moderate,0,0,5,17,52,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,NMVVUUNFDGD4,CHAMPAIGN COUNTY,Urbana,2025,2025-12-GSAFAC-0000428243,2025-12-31,2026-11-12,4206496,22,Moderate,0,0,5,17,43,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,FM7CPUC1Q278,Southern Local School District,Corning,2025,2025-06-GSAFAC-0000392900,2025-06-30,2026-05-28,3646573,22,Moderate,0,0,5,17,59,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
+OH,C257A8WCLTT5,Whitewater Township Regional Sewer and Water District,Miamitown,2025,2025-12-GSAFAC-0000426481,2025-12-31,2026-12-22,3397788,22,Moderate,0,0,5,17,83,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,GGTLTB7XDC99,Norwalk City School District,Norwalk,2025,2025-06-GSAFAC-0000409176,2025-06-30,2026-03-31,3272684,22,Moderate,0,0,5,17,1,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,E9ZSPG96LD14,WAPAKONETA CITY SCHOOL DISTRICT,Wapakoneta,2025,2025-06-GSAFAC-0000409647,2025-06-30,2026-03-31,2864685,22,Moderate,0,0,5,17,1,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 OH,Q8BWJEVMH3B4,MADISON LOCAL SCHOOL DISTRICT,Madison,2025,2025-06-GSAFAC-0000421016,2025-06-30,2026-06-17,2492934,22,Moderate,0,0,5,17,79,0,0,fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
@@ -11395,6 +11436,7 @@ OH,FKGWK7FAHHE9,CITY OF AKRON,Akron,2025,2025-12-GSAFAC-0000422315,2025-12-31,20
 OH,CBCDMNJHARK5,Chillicothe City School District,Chillicothe,2025,2025-06-GSAFAC-0000412730,2025-06-30,2026-03-31,6156673,18,Moderate,0,0,5,13,1,0,0,fs_material_noncompliance;late;prior_findings_reported
 OH,DRETM5M69EX6,Adena Local School District,Frankfort,2025,2025-06-GSAFAC-0000415540,2025-06-30,2026-05-19,2049007,18,Moderate,0,0,5,13,50,0,0,fs_material_noncompliance;late;prior_findings_reported
 OH,TSUVLSM5LEY3,Canton City School District,Canton,2025,2025-06-GSAFAC-0000415938,2025-06-30,2026-06-22,40895760,17,Moderate,0,0,0,17,84,0,0,late;prior_findings_reported;not_low_risk_auditee
+OH,QG8LLA7CK1L7,PARMA CITY SCHOOL DISTRICT,Parma,2025,2025-06-GSAFAC-0000440022,2025-06-30,2026-12-22,16215080,17,Moderate,0,0,0,17,267,0,0,late;prior_findings_reported
 OH,CN5HQ6JGF4F5,Cleveland-Cuyahoga County Port Authority,Cleveland,2025,2025-12-GSAFAC-0000407513,2025-12-31,2026-11-06,15141912,17,Moderate,0,0,0,17,37,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,ZZ3UCKLJE1H1,Massillon City School District,Massillon,2025,2025-06-GSAFAC-0000404862,2025-06-30,2026-06-11,7721066,17,Moderate,0,0,0,17,73,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,FB4JK2EDBDH7,CITY OF INDEPENDENCE,Cleveland,2025,2025-12-GSAFAC-0000432121,2025-12-31,2026-10-06,5220380,17,Moderate,0,0,0,17,6,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -11419,6 +11461,7 @@ OH,DF9NHC6EBNK7,"Mental Health, Drug and Alcohol Services Board of Logan and Cha
 OH,MBNPC1CSRKH4,Bridgeport Exempted Village School District,Bridgeport,2025,2025-06-GSAFAC-0000408820,2025-06-30,2026-03-31,2038942,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,CQDEA4EK2WN7,Lakeview Local School District,Cortland,2025,2025-06-GSAFAC-0000414201,2025-06-30,2026-03-31,1973461,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,FMSWLJJEHJC5,SHEFFIELD-SHEFFIELD LAKE CITY SCHOOL DISTRICT,Sheffield,2025,2025-06-GSAFAC-0000398759,2025-06-30,2026-03-31,1969338,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
+OH,QK7KPLG76NK3,HORIZON SCIENCE ACADEMY ELEMENTARY SCHOOL,Columbus,2025,2025-06-GSAFAC-0000433158,2025-06-30,2026-12-18,1943822,17,Moderate,0,0,0,17,263,0,0,late;prior_findings_reported
 OH,MC1TZ4JHBD13,Perkins Local School District,Sandusky,2025,2025-06-GSAFAC-0000408630,2025-06-30,2026-04-16,1934770,17,Moderate,0,0,0,17,17,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,MPC8NCRLY665,OLMSTED FALLS CITY SCHOOL DISTRICT,Olmsted Falls,2025,2025-06-GSAFAC-0000398867,2025-06-30,2026-03-31,1927361,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,UBKLS35MALP3,TRI CO ALCOHOL DRUG ADDITION,Van Wert,2025,2025-06-GSAFAC-0000419451,2025-06-30,2026-06-10,1856670,17,Moderate,0,0,0,17,72,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -11439,6 +11482,7 @@ OH,YEBXFNMQE5X8,ZANESVILLE MUSKINGUM COUNTY GENERAL HEALTH DISTRICT,Zanesville,2
 OH,RRPPUDUJ6FQ9,Lockland Local School District,Cincinnati,2025,2025-06-GSAFAC-0000410863,2025-06-30,2026-05-07,1244432,17,Moderate,0,0,0,17,38,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,GBLRKEEZS1B5,Eastern Local School District,Reedsville,2025,2025-06-GSAFAC-0000408116,2025-06-30,2026-03-31,1121259,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,LAY7D838DHH9,Wellington Exempted Village School District,Wellington,2025,2025-06-GSAFAC-0000409668,2025-06-30,2026-03-31,1023512,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
+OH,DWYNBMYMKKC5,"Horizon Science Academy, Inc.",Columbus,2025,2025-06-GSAFAC-0000431917,2025-06-30,2026-12-18,991158,17,Moderate,0,0,0,17,263,0,0,late;prior_findings_reported
 OH,NX19VNWHYNR5,Joseph Badger Local School District,Kinsman,2025,2025-06-GSAFAC-0000407456,2025-06-30,2026-05-07,940040,17,Moderate,0,0,0,17,38,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,N5HMB8GB1KN3,COLUMBUS PREPARATORY ACADEMY,Columbus,2025,2025-06-GSAFAC-0000420245,2025-06-30,2026-06-08,915089,17,Moderate,0,0,0,17,70,0,0,late;prior_findings_reported;not_low_risk_auditee
 OH,SU4KMMM992L4,Osnaburg Local School District,East Canton,2025,2025-06-GSAFAC-0000398533,2025-06-30,2026-06-02,900158,17,Moderate,0,0,0,17,64,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -12296,6 +12340,7 @@ OK,QA6LS3CLAEU4,Kiamichi Technology Center,Wilburton,2025,2025-06-GSAFAC-0000409
 OK,WC7DGNKGFMJ1,Idabel Housing Authority,Idabel,2025,2025-06-GSAFAC-0000411141,2025-06-30,2026-03-25,1172043,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 OK,HN7PVNVSV8N3,City of Minco,Minco,2025,2025-06-GSAFAC-0000410006,2025-06-30,2026-03-24,1127833,11,Low,0,6,0,5,0,1,0,fs_significant_deficiency;prior_findings_reported
 OK,GTLHGBUGLWF3,Oklahoma Turnpike Authority,Oklahoma City,2025,2025-12-GSAFAC-0000411495,2025-12-31,2026-04-30,125234819,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
+OK,NG8FKKNYSEV5,"City of Tulsa, Oklahoma",Tulsa,2025,2025-06-GSAFAC-0000397093,2025-06-30,2026-01-09,94214057,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 OK,MWFTLQL8MEY4,"Independent School District No. 89 of Oklahoma County, Oklahoma",Oklahoma City,2025,2025-06-GSAFAC-0000406534,2025-06-30,2026-03-12,75382127,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 OK,H4D5R113DJT9,Moore Independent School District,Moore,2025,2025-06-GSAFAC-0000406375,2025-06-30,2026-03-03,22479655,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 OK,GPDHN1ZVXG38,City of Edmond,Edmond,2025,2025-06-GSAFAC-0000403664,2025-06-30,2026-02-18,19656584,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -12940,7 +12985,7 @@ PA,NE7KYQRN6377,BRISTOL TOWNSHIP SCHOOL DISTRICT,Levittown,2025,2025-06-GSAFAC-0
 PA,Q6C8JZY57LU5,COLONIAL SCHOOL DISTRICT,Plymouth Meeting,2025,2025-06-GSAFAC-0000425988,2025-06-30,2026-08-09,4917859,21,Moderate,0,0,0,21,132,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,GWFTFJYBAW75,WAYNESBORO AREA SCHOOL DISTRICT,Waynesboro,2025,2025-06-GSAFAC-0000434442,2025-06-30,2026-11-16,4349566,21,Moderate,0,0,0,21,231,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,H5BBX6CB52K3,CHELTENHAM TOWNSHIP SCHOOL DISTRICT,Elkins Park,2025,2025-06-GSAFAC-0000427583,2025-06-30,2026-09-01,3879516,21,Moderate,0,0,0,21,155,0,0,late;prior_findings_reported;not_low_risk_auditee
-PA,FGLECAX486G9,PERKIOMEN VALLEY SCHOOL DISTRICT,Collegeville,2025,2025-06-GSAFAC-0000432451,2025-06-30,2026-10-14,2525648,21,Moderate,0,0,0,21,198,0,0,late;prior_findings_reported;not_low_risk_auditee
+PA,FGLECAX486G9,PERKIOMEN VALLEY SCHOOL DISTRICT,Collegeville,2025,2025-06-GSAFAC-0000439941,2025-06-30,2026-10-14,2525648,21,Moderate,0,0,0,21,198,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,FKXFHGB2DJW4,COLUMBIA BOROUGH SCHOOL DISTRICT,Columbia,2025,2025-06-GSAFAC-0000426879,2025-06-30,2026-08-20,2473537,21,Moderate,0,0,0,21,143,3,0,late;prior_findings_reported;not_low_risk_auditee
 PA,T5JDDQWPUPP3,TUSCARORA SCHOOL DISTRICT,Mercersburg,2025,2025-06-GSAFAC-0000438147,2025-06-30,2026-12-16,2393752,21,Moderate,0,0,0,21,261,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,HD83BK2TSLL3,BANGOR AREA SCHOOL DISTRICT,Bangor,2025,2025-06-GSAFAC-0000421696,2025-06-30,2026-06-30,2392171,21,Moderate,0,0,0,21,92,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -12994,6 +13039,7 @@ PA,FWUEC82FV4L5,EASTERN LANCASTER COUNTY SCHOOL DISTRICT,New Holland,2025,2025-0
 PA,MT6PNHGGH1N5,FOREST HILLS SCHOOL DISTRICT,Sidman,2025,2025-06-GSAFAC-0000434986,2025-06-30,2026-11-20,3064416,17,Moderate,0,0,0,17,235,0,0,late;prior_findings_reported
 PA,ZBN8V2QGLE95,PHOENIXVILLE AREA SCHOOL DISTRICT,Phoenixville,2025,2025-06-GSAFAC-0000419376,2025-06-30,2026-05-27,2710193,17,Moderate,0,0,0,17,58,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,HCKKM7KJGPL9,DONEGAL SCHOOL DISTRICT,Mount Joy,2025,2025-06-GSAFAC-0000435332,2025-06-30,2026-12-03,2679476,17,Moderate,0,0,0,17,248,0,0,late;prior_findings_reported
+PA,D939REMKMSL4,CHADDS FORD TOWNSHIP,Chadds Ford,2025,2025-12-GSAFAC-0000439250,2025-12-31,2026-12-22,2612304,17,Moderate,0,0,0,17,83,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,E6LZW3XLN767,SOUTH ALLEGHENY SCHOOL DISTRICT,Mckeesport,2025,2025-06-GSAFAC-0000418014,2025-06-30,2026-05-13,2508564,17,Moderate,0,0,0,17,44,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,SHWVKD7A3LJ1,MANHEIM CENTRAL SCHOOL DISTRICT,Manheim,2025,2025-06-GSAFAC-0000417813,2025-06-30,2026-05-11,2401420,17,Moderate,0,0,0,17,42,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,KLJRT7X6R3C4,TOWANDA AREA SCHOOL DISTRICT,Towanda,2025,2025-06-GSAFAC-0000433108,2025-06-30,2026-10-23,2222075,17,Moderate,0,0,0,17,207,0,0,late;prior_findings_reported
@@ -13011,6 +13057,7 @@ PA,JH58MHAH1DK4,Washington County Conservation District,Washington,2025,2025-12-
 PA,ZAKZRZQXCTT8,EASTON AREA JOINT SEWER AUTHORITY,Easton,2025,2025-12-GSAFAC-0000434612,2025-12-31,2026-11-03,1000000,17,Moderate,0,0,0,17,34,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,RYQFTQSQ6L33,MONROE CAREER AND TECHNICAL INSTITUTE,Bartonsville,2025,2025-06-GSAFAC-0000416154,2025-06-30,2026-04-21,931601,17,Moderate,0,0,0,17,22,0,0,late;prior_findings_reported;not_low_risk_auditee
 PA,J4QYLRK4VSR5,Philadelphia Regional Port Authority,Philadelphia,2025,2025-06-GSAFAC-0000410045,2025-06-30,2026-03-31,890997,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
+PA,ENUSJRB5N543,Lehigh Valley Dual Language Charter School,Bethlehem,2025,2025-06-GSAFAC-0000440672,2025-06-30,2026-12-23,870546,17,Moderate,0,0,0,17,268,0,0,late;prior_findings_reported
 PA,TXQZPQ8QWZE6,Schuylkill County Municipal Authority,Pottsville,2025,2025-07-GSAFAC-0000387317,2025-07-31,2025-11-12,5624714,16,Moderate,0,0,11,5,0,1,0,program_modified_opinion;questioned_costs;prior_findings_reported
 PA,T1YQC1KV96W5,"LAWRENCE COUNTY DRUG AND ALCOHOL COMMISSION, INC.",New Castle,2025,2025-06-GSAFAC-0000407044,2025-06-30,2026-03-25,1850365,16,Moderate,7,0,0,9,0,0,0,fs_opinion_qualified;prior_findings_reported;not_low_risk_auditee
 PA,QMM4P67BA2D5,MONTGOMERY COUNTY HOUSING AUTHORITY,Norristown,2025,2025-12-GSAFAC-0000430521,2025-12-31,2026-09-25,60212143,15,Moderate,0,0,6,9,0,2,2,repeat_finding;prior_findings_reported;not_low_risk_auditee
@@ -13137,7 +13184,6 @@ PA,C51BKT1Q6AH9,PENNCREST SCHOOL DISTRICT,Saegertown,2025,2025-06-GSAFAC-0000398
 PA,L8JVXCEP88F8,MCKEAN TOWNSHIP,Mckean,2025,2025-12-GSAFAC-0000430226,2025-12-31,2026-09-29,3025061,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 PA,G5ZJAY9MVTH1,County of Susquehanna,Montrose,2025,2025-12-GSAFAC-0000431401,2025-12-31,2026-09-30,2915389,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 PA,R224M9LSX6R6,Conemaugh Township Municipal Authority,Davidsville,2025,2025-12-GSAFAC-0000416298,2025-12-31,2026-04-23,2815036,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
-PA,MMXMZ6BG7GG1,SCHOOL DISTRICT OF HAVERFORD TOWNSHIP,Havertown,2025,2025-06-GSAFAC-0000391472,2025-06-30,2025-12-29,2735560,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 PA,GKN1QW26VDF1,MOON AREA SCHOOL DISTRICT,Moon Township,2025,2025-06-GSAFAC-0000389992,2025-06-30,2026-01-16,2624292,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 PA,M72ALJHD32C3,BERKS COUNTY CONSERVATION DIST,Leesport,2025,2025-12-GSAFAC-0000430481,2025-12-31,2026-09-30,2614008,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 PA,XKL3AC1SPDP3,REDEVELOPMENT AUTHORITY OF THE COUNTY OF WESTMORELAND,Greensburg,2025,2025-12-GSAFAC-0000418612,2025-12-31,2026-05-27,2585435,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -13357,6 +13403,7 @@ PA,SB62PCZRV4V2,Northampton Area School District,Northampton,2025,2025-06-GSAFAC
 PA,MUWGMNJ8BGT5,NORTHERN TIER REGIONAL PLANNING AND DEVELOPMENT COMMISSION,Towanda,2025,2025-06-GSAFAC-0000408226,2025-06-30,2026-03-23,4288366,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,S6BPFL64KXP5,WALLENPAUPACK AREA SCHOOL DISTRICT,Hawley,2025,2025-06-GSAFAC-0000394442,2025-06-30,2025-12-22,4272405,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,H66KUFFW9GK5,Shikellamy School District,Sunbury,2025,2025-06-GSAFAC-0000394767,2025-06-30,2026-02-11,4254553,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+PA,H2K5E6A9ASV4,BRADFORD AREA SCHOOL DISTRICT,Bradford,2025,2025-06-GSAFAC-0000386798,2025-06-30,2026-01-05,4251752,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,EVMCRXTKJJ28,GOVERNOR MIFFLIN SCHOOL DISTRICT,Shillington,2025,2025-06-GSAFAC-0000400189,2025-06-30,2026-02-02,4245047,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,UF2XFLMJEJG4,SPRING-FORD AREA SCHOOL DISTRICT,Royersford,2025,2025-06-GSAFAC-0000388805,2025-06-30,2025-12-11,4244606,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,JHRXQ1KLANG5,Cornwall-Lebanon School District,Lebanon,2025,2025-06-GSAFAC-0000389505,2025-06-30,2025-12-26,4228398,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -13676,7 +13723,6 @@ PA,DMWEMABGS5Q8,Millville Area School District,Millville,2025,2025-06-GSAFAC-000
 PA,HDDCUTNGPSB5,SHENANGO AREA SCHOOL DISTRICT,New Castle,2025,2025-06-GSAFAC-0000402498,2025-06-30,2026-02-10,919918,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,NMFEEAUMBN33,LACKAWANNA TRAIL SCHOOL DISTRICT,Factoryville,2025,2025-06-GSAFAC-0000406499,2025-06-30,2026-03-04,912658,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,GHG6B1U1D489,SALISBURY-ELK LICK SCHOOL DISTRICT,Salisbury,2025,2025-06-GSAFAC-0000401778,2025-06-30,2026-02-03,881019,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-PA,ENUSJRB5N543,Lehigh Valley Dual Language Charter School,Bethlehem,2025,2025-06-GSAFAC-0000397411,2025-06-30,2026-01-23,870546,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,KJ8JERU91XL9,Mars Area School District,Mars,2025,2025-06-GSAFAC-0000410869,2025-06-30,2026-03-30,857771,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,CFXLV8J8LKK6,WEATHERLY AREA SCHOOL DISTRICT,Weatherly,2025,2025-06-GSAFAC-0000402740,2025-06-30,2026-02-17,847961,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 PA,HAXXZLD1HTB5,SUGAR VALLEY RURAL CHARTER SCHOOL,Loganton,2025,2025-06-GSAFAC-0000392979,2025-06-30,2026-01-07,843825,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -13826,7 +13872,6 @@ RI,LDAKZDF4BRN1,TOWN OF LINCOLN HOUSING AUTHORITY,Lincoln,2025,2025-09-GSAFAC-00
 RI,G4G1QCV5R715,WEST SPRINGFIELD HOUSING AUTHORITY,West Springfield,2025,2025-03-GSAFAC-0000385185,2025-03-31,2025-12-01,3090200,16,Moderate,7,0,0,9,0,0,0,fs_opinion_qualified;prior_findings_reported;not_low_risk_auditee
 RI,D78KML6WR2G5,TOWN OF BURRILLVILLE HOUSING AUTHORITY,Harrisville,2025,2025-09-GSAFAC-0000417894,2025-09-30,2026-05-08,1200549,16,Moderate,7,0,0,9,0,0,0,fs_opinion_qualified;prior_findings_reported;not_low_risk_auditee
 RI,KPE4E3JLLWZ7,"Town of North Smithfield, Rhode Island",North Smithfield,2025,2025-06-GSAFAC-0000402317,2025-06-30,2026-02-06,6339930,15,Moderate,0,10,0,5,0,3,0,fs_significant_deficiency;program_material_weakness;prior_findings_reported
-RI,FELDVXYBJUA1,GREENFIELD HOUSING AUTHORITY,Greenfield,2025,2025-03-GSAFAC-0000392852,2025-03-31,2025-12-22,4550977,12,Low,7,0,0,5,0,0,0,fs_opinion_qualified;prior_findings_reported
 RI,K2MUVH3LXML5,JOHNSTON HOUSING AUTHORITY,Johnston,2025,2025-12-GSAFAC-0000427026,2025-12-31,2026-09-30,3696509,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 RI,MSENJGRZLAG7,Exeter-West Greenwich Regional School District,West Greenwich,2025,2025-06-GSAFAC-0000402737,2025-06-30,2026-02-09,1699845,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 RI,EK1GE3LGCEJ8,HOUSING AUTHORITY OF THE CITY OF NEWPORT,Newport,2025,2025-03-GSAFAC-0000390670,2025-03-31,2025-12-18,14294372,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -13843,10 +13888,10 @@ RI,EMJ3B3QYYLX1,HOUSING AUTHORITY OF CITY OF WOONSOCKET,Woonsocket,2025,2025-12-
 RI,RSRJG9KSBBE5,"City of Newport, Rhode Island",Newport,2025,2025-06-GSAFAC-0000412130,2025-06-30,2026-03-30,8892114,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,TCPWNDG1BBJ6,"City of Central Falls, Rhode Island",Central Falls,2025,2025-06-GSAFAC-0000396029,2025-06-30,2026-01-22,6858841,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,NCNBDDMLM8E9,"Town of South Kingstown, Rhode Island",Wakefield,2025,2025-06-GSAFAC-0000410327,2025-06-30,2026-03-27,6778663,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-RI,GA1QBJ276NK6,YARMOUTH HOUSING AUTHORITY,South Yarmouth,2025,2025-03-GSAFAC-0000385629,2025-03-31,2025-10-17,6103584,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,QJNMA1W321U9,TOWN OF COVENTRY HOUSING AUTHORITY,Coventry,2025,2025-12-GSAFAC-0000424703,2025-12-31,2026-09-17,5015345,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,FMHDMK8Q67L3,TOWN OF CUMBERLAND HOUSING AUTHORITY,Cumberland,2025,2025-03-GSAFAC-0000391072,2025-03-31,2025-12-22,4701338,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,Q59JLY2G2KT3,Town of Narragansett Rhode Island,Narragansett,2025,2025-06-GSAFAC-0000411802,2025-06-30,2026-03-26,4333218,5,Low,0,0,0,5,0,0,0,prior_findings_reported
+RI,HSZMK99M5J17,BRATTLEBORO HOUSING AUTHORITY D/B/A BRATTLEBORO HOUSING PARTNERSHIPS,Brattleboro,2025,2025-03-GSAFAC-0000394404,2025-03-31,2025-12-23,3190856,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,T8G8SBLWH4L6,WARREN HOUSING AUTHORITY,Warren,2025,2025-06-GSAFAC-0000400431,2025-06-30,2026-02-26,3073721,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,RAF9HDGU6S37,Town of Bristol Housing Authority,Bristol,2025,2025-06-GSAFAC-0000401095,2025-06-30,2026-03-02,3026475,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 RI,SRS7BMZA2BL1,HOUSING AUTHORITY OF THE TOWN OF SOUTH KINGSTOWN,Wakfield,2025,2025-03-GSAFAC-0000388535,2025-03-31,2025-12-09,2555291,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -13954,7 +13999,6 @@ SC,PTCGEEGSD1D1,Laurens County,Laurens,2025,2025-06-GSAFAC-0000416843,2025-06-30
 SC,U6MKGXHNECJ4,Lancaster County Commission on Alcohol and Drug Abuse,Lancaster,2025,2025-06-GSAFAC-0000419482,2025-06-30,2026-06-02,1192399,13,Low,0,0,0,13,64,0,0,late;prior_findings_reported
 SC,L7N3JTMLJ7X5,ANDERSON-OCONEE BEHAVIORAL HEALTH SERVICES,Anderson,2025,2025-06-GSAFAC-0000410557,2025-06-30,2026-04-01,1164728,13,Low,0,0,0,13,2,0,0,late;prior_findings_reported
 SC,T2E6MKLX88B9,School District of Lee County,Bishopville,2025,2025-06-GSAFAC-0000394272,2025-06-30,2025-12-24,32099639,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
-SC,DAMBLMMM6949,North Charleston Housing Authority,North Charleston,2025,2025-06-GSAFAC-0000386527,2025-06-30,2026-01-14,29019343,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 SC,HYANFXDMS1F5,Spartanburg County School District Two,Chesnee,2025,2025-06-GSAFAC-0000391440,2025-06-30,2025-12-16,20432259,11,Low,0,6,0,5,0,4,0,fs_significant_deficiency;prior_findings_reported
 SC,K7RQAARZMJN3,Spartanburg County School District Five,Duncan,2025,2025-06-GSAFAC-0000390689,2025-06-30,2025-12-19,11146617,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
 SC,CLMJF2ASB1J9,Union County School District,Union,2025,2025-06-GSAFAC-0000392862,2025-06-30,2025-12-18,7814150,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
@@ -14160,6 +14204,7 @@ SD,MZALJJHTAB63,SIOUX FALLS SCHOOL DISTRICT 49-5,Sioux Falls,2025,2025-06-GSAFAC
 SD,ZT1DJD1GKKE5,ABERDEEN SCHOOL DISTRICT 6-1,Aberdeen,2025,2025-06-GSAFAC-0000416313,2025-06-30,2026-04-24,5062179,32,Moderate,0,15,0,17,25,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 SD,T4CRCDESCJH8,TIMBER LAKE SCHOOL DISTRICT NO 20-3,Timber Lake,2025,2025-06-GSAFAC-0000413317,2025-06-30,2026-03-31,4767826,32,Moderate,0,15,0,17,1,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 SD,KS35Q96LDJ64,YANKTON SCHOOL DISTRICT 63-3,Yankton,2025,2025-06-GSAFAC-0000418174,2025-06-30,2026-05-21,3648059,32,Moderate,0,15,0,17,52,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+SD,CNZWETPVLKY7,Lincoln County,Canton,2025,2025-12-GSAFAC-0000440885,2025-12-31,2026-12-23,2167737,32,Moderate,0,15,0,17,84,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 SD,NFENNZJSL2Q3,IRENE CITY HALL,Irene,2025,2025-12-GSAFAC-0000433392,2025-12-31,2026-11-03,1740875,32,Moderate,0,15,0,17,34,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 SD,CGW2AKPNNK48,B-Y WATER DISTRICT,Tabor,2025,2025-12-GSAFAC-0000409449,2025-12-31,2026-03-20,3030727,31,Moderate,0,19,3,9,0,1,1,fs_material_weakness;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 SD,L1C9JGRALZ95,RAPID VALLEY SANITARY DISTRICT WATER SERVICE,Rapid City,2025,2025-12-GSAFAC-0000419681,2025-12-31,2026-06-30,2175019,31,Moderate,0,19,3,9,0,1,1,fs_material_weakness;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
@@ -14594,9 +14639,9 @@ TN,KLLEJGNHZ4T1,Union City Housing Authority,Union City,2025,2025-03-GSAFAC-0000
 TN,HEWNBKNHL9L3,Cumberland Area Investment Corporation,Cookeville,2025,2025-06-GSAFAC-0000393666,2025-06-30,2025-12-23,1022178,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TN,HV8VDQ99AZN5,Paris Housing Authority,Paris,2025,2025-06-GSAFAC-0000408806,2025-06-30,2026-03-30,963765,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,CNVLNM6LHKN7,"HOUSING AUTHORITY OF THE TOWN OF ANTHONY, TEXAS",Anthony,2025,2025-09-GSAFAC-0000429877,2025-09-30,2026-09-30,3160528,67,High,7,19,20,21,92,4,3,fs_opinion_qualified;fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
-TX,V7SPYNFKXHN9,HOUSING AUTHORITY OF CITY OF HOUSTON,Houston,2025,2025-12-GSAFAC-0000429258,2025-12-31,2026-09-30,309131072,58,High,10,19,20,9,0,6,6,fs_opinion_disclaimer_or_adverse;fs_material_weakness;program_material_weakness;fs_material_noncompliance;program_modified_opinion;repeat_finding;prior_findings_reported;not_low_risk_auditee
 TX,N5ELUNS44TE1,CITY OF MISSION,Mission,2025,2025-09-GSAFAC-0000424932,2025-09-30,2026-07-28,3711193,52,Elevated,0,21,14,17,28,18,5,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 TX,KEG5SDTMFR65,CITY OF LINDEN,Linden,2025,2025-09-GSAFAC-0000429147,2025-09-30,2026-09-24,1654034,52,Elevated,0,25,10,17,86,2,0,fs_material_weakness;fs_significant_deficiency;program_material_weakness;fs_material_noncompliance;questioned_costs;late;prior_findings_reported;not_low_risk_auditee
+TX,V7SPYNFKXHN9,HOUSING AUTHORITY OF CITY OF HOUSTON,Houston,2025,2025-12-GSAFAC-0000438449,2025-12-31,2026-12-18,309471231,51,Elevated,0,19,15,17,79,6,6,fs_material_weakness;program_material_weakness;program_modified_opinion;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 TX,F9JSBFLZKA72,"City of Wallis, Texas",Wallis,2025,2025-09-GSAFAC-0000415926,2025-09-30,2026-04-17,3014624,50,Elevated,7,25,9,9,0,3,3,fs_opinion_qualified;fs_material_weakness;fs_significant_deficiency;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 TX,SK8BQZM1Z5P5,GALVESTON COUNTY HEALTH DISTRICT,La Marque,2025,2025-09-GSAFAC-0000427994,2025-09-30,2026-09-10,7831805,45,Elevated,0,19,9,17,72,6,3,fs_material_weakness;program_material_weakness;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 TX,RQMDJ55MTQM3,GULF COAST TRANSIT DISTRICT,Texas City,2025,2025-09-GSAFAC-0000415479,2025-09-30,2026-04-14,6691961,44,Elevated,0,19,16,9,0,2,2,fs_material_weakness;program_material_weakness;fs_material_noncompliance;questioned_costs;repeat_finding;prior_findings_reported;not_low_risk_auditee
@@ -14647,6 +14692,7 @@ TX,K8PLDVRARJY9,DALLAM HARTLEY COUNTIES HOSPITAL DISTRICT,Dalhart,2025,2025-07-G
 TX,Q59PJ5QRFUE9,CITY OF MOUNT PLEASANT,Mount Pleasant,2025,2025-09-GSAFAC-0000423488,2025-09-30,2026-07-02,1350010,32,Moderate,0,15,0,17,2,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 TX,VV35QU86K565,CITY OF MINEOLA,Mineola,2025,2025-09-GSAFAC-0000423688,2025-09-30,2026-07-07,1237139,32,Moderate,0,15,0,17,7,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 TX,FRH5QN57NM28,SOMERVILLE INDEPENDENT SCHOOL DISTRICT,Somerville,2025,2025-08-GSAFAC-0000427056,2025-08-31,2026-11-13,938241,32,Moderate,0,15,0,17,166,0,0,fs_material_weakness;late;prior_findings_reported
+TX,LZNMS581FC86,TROUP INDEPENDENT SCHOOL DISTRICT,Troup,2025,2025-08-GSAFAC-0000427053,2025-08-31,2026-12-18,882186,32,Moderate,0,15,0,17,201,0,0,fs_material_weakness;late;prior_findings_reported
 TX,JATCPRMTR2S9,BROADDUS INDEPENDENT SCHOOL DISTRICT,Broaddus,2025,2025-06-GSAFAC-0000423327,2025-06-30,2026-07-13,852381,32,Moderate,0,15,0,17,105,0,0,fs_material_weakness;late;prior_findings_reported
 TX,MMCTF68CCA43,Citizens Medical Center,Victoria,2025,2025-06-GSAFAC-0000408355,2025-06-30,2026-03-24,805753,32,Moderate,0,19,8,5,0,1,1,fs_material_weakness;program_material_weakness;fs_material_noncompliance;repeat_finding;prior_findings_reported
 TX,YEK9F26W1J65,"Henderson County, Texas",Athens,2025,2025-12-GSAFAC-0000430871,2025-12-31,2026-09-30,4253803,31,Moderate,7,15,0,9,0,0,0,fs_opinion_qualified;fs_material_weakness;prior_findings_reported;not_low_risk_auditee
@@ -14891,7 +14937,6 @@ TX,XLHWRFJ8K6R8,DALLAS HOUSING AUTHORITY,Dallas,2025,2025-12-GSAFAC-0000428983,2
 TX,KQ3GR6LGG116,Housing Authority of the City of San Antonio,San Antonio,2025,2025-06-GSAFAC-0000409726,2025-06-30,2026-03-25,222609558,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 TX,WGCSBPYDLS78,County of Bexar (Bexar County),San Antonio,2025,2025-09-GSAFAC-0000421043,2025-09-30,2026-06-26,218784509,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 TX,S1ETLA9BNCC5,"Collin County, Texas",Mckinney,2025,2025-09-GSAFAC-0000414425,2025-09-30,2026-04-22,102405421,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
-TX,NG8FKKNYSEV5,"City of Tulsa, Oklahoma",Tulsa,2025,2025-06-GSAFAC-0000397093,2025-06-30,2026-01-09,94214057,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 TX,QZLGDCCP1DW7,City of Grand Prairie,Grand Prairie,2025,2025-09-GSAFAC-0000419736,2025-09-30,2026-06-23,82907312,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
 TX,GJJHZSZVQWR6,"EL PASO, COUNTY OF",El Paso,2025,2025-09-GSAFAC-0000419799,2025-09-30,2026-06-03,71523653,9,Low,0,0,0,9,0,1,0,prior_findings_reported;not_low_risk_auditee
 TX,MAMHT8BAPS95,"Workforce Solutions Borderplex, Inc.",El Paso,2025,2025-09-GSAFAC-0000415022,2025-09-30,2026-04-27,55555838,9,Low,0,0,0,9,0,0,0,prior_findings_reported;not_low_risk_auditee
@@ -15812,7 +15857,6 @@ TX,YDEKJVMFM2L6,London I.S.D.,Corpus Christi,2025,2025-08-GSAFAC-0000399692,2025
 TX,G29TH2JDHHH3,BRAZOS INDEPENDENT SCHOOL DISTRICT,Wallis,2025,2025-08-GSAFAC-0000402557,2025-08-31,2026-02-06,906051,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,ZQF2WA1H82B4,DAWSON INDEPENDENT SCHOOL DISTRICT,Dawson,2025,2025-08-GSAFAC-0000398840,2025-08-31,2026-01-16,900176,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,CRYQMH6B15E5,EDGEWOOD INDEPENDENT SCHOOL DISTRICT,Edgewood,2025,2025-08-GSAFAC-0000401802,2025-08-31,2026-02-03,882205,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-TX,LZNMS581FC86,Troup Independent School District,Troup,2025,2025-08-GSAFAC-0000406744,2025-08-31,2026-03-04,882186,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,ZE2ACBHR9AN4,Harris County Juvenile Board,Houston,2025,2025-08-GSAFAC-0000400482,2025-08-31,2026-02-02,874065,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,TLDUFN3QE3C6,EDNA HOUSING AUTHORITY,Edna,2025,2025-03-GSAFAC-0000392296,2025-03-31,2025-12-16,869161,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 TX,MJBZZLVNVGS8,Olton Independent School District,Olton,2025,2025-08-GSAFAC-0000393920,2025-08-31,2025-12-19,866540,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -16360,7 +16404,6 @@ VT,HMEGKM92L3M5,Rutland Northeast Supervisory Union,Brandon,2025,2025-06-GSAFAC-
 VT,N891WHJFSZB4,Addison Central School District,Middlebury,2025,2025-06-GSAFAC-0000411177,2025-06-30,2026-03-25,3426892,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 VT,J351A1SBEAE5,South Burlington School District,South Burlington,2025,2025-06-GSAFAC-0000398555,2025-06-30,2026-01-19,3388946,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 VT,FJLWS4M3D3K5,Bennington-Rutland Supervisory Union,Sunderland,2025,2025-06-GSAFAC-0000403721,2025-06-30,2026-02-13,3291595,5,Low,0,0,0,5,0,0,0,prior_findings_reported
-VT,HSZMK99M5J17,BRATTLEBORO HOUSING AUTHORITY D/B/A BRATTLEBORO HOUSING PARTNERSHIPS,Brattleboro,2025,2025-03-GSAFAC-0000394404,2025-03-31,2025-12-23,3190856,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 VT,QLSMM3HYJJP1,"City of South Burlington, Vermont",South Burlington,2025,2025-06-GSAFAC-0000401693,2025-06-30,2026-02-19,2863463,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 VT,HB45DSU72PD9,Slate Valley Unified Union School District,Fair Haven,2025,2025-06-GSAFAC-0000402950,2025-06-30,2026-02-10,2733667,5,Low,0,0,0,5,0,0,0,prior_findings_reported
 VT,L116QGJM4RJ9,City of Essex Junction,Essex Junction,2025,2025-06-GSAFAC-0000396905,2025-06-30,2026-01-16,2706301,5,Low,0,0,0,5,0,0,0,prior_findings_reported
@@ -16393,7 +16436,10 @@ WA,K7PFUXSNPDU8,Soap Lake School District No. 156,Soap Lake,2025,2025-08-GSAFAC-
 WA,K9JFLZNMDM85,Lewis Mason Thurston Area Agency on Aging,Olympia,2025,2025-12-GSAFAC-0000432131,2025-12-31,2026-10-06,12410651,33,Moderate,10,6,0,17,6,0,0,fs_opinion_disclaimer_or_adverse;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WA,P1SDBNX9U258,YAKIMA COUNTY,Yakima,2025,2025-12-GSAFAC-0000430746,2025-12-31,2026-12-15,18547505,32,Moderate,0,15,0,17,76,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WA,QUWNAPB8T1M7,FIFE SCHOOL DISTRICT,Milton,2025,2025-08-GSAFAC-0000419321,2025-08-31,2026-05-27,3101046,32,Moderate,10,4,9,9,0,3,3,fs_opinion_disclaimer_or_adverse;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
+WA,FNSGJ46UJ4P3,PORT OF OLYMPIA,Olympia,2025,2025-12-GSAFAC-0000439614,2025-12-31,2026-12-21,2296666,32,Moderate,0,15,0,17,82,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+WA,ZBKYCTZ3QPK5,CITY OF ANACORTES,Anacortes,2025,2025-12-GSAFAC-0000438874,2025-12-31,2026-12-22,1700011,32,Moderate,0,15,0,17,83,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WA,ZWKGV29UYH93,WELLPINIT SCHOOL DISTRICT 49,Wellpinit,2025,2025-08-GSAFAC-0000419334,2025-08-31,2026-08-20,5235559,31,Moderate,10,4,0,17,81,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+WA,KMHJATAGCWS5,OKANOGAN COUNTY,Okanogan,2025,2025-12-GSAFAC-0000423542,2025-12-31,2026-12-17,4155487,31,Moderate,10,4,0,17,78,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WA,S2K3EKUHFGD5,PIERCE COUNTY FIRE DISTRICT NO 3,University Place,2025,2025-12-GSAFAC-0000429351,2025-12-31,2026-12-04,1332374,31,Moderate,10,4,0,17,65,3,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WA,MCQEFMM2LJA4,CITY OF CHENEY,Cheney,2025,2025-12-GSAFAC-0000432652,2025-12-31,2026-11-12,1107617,31,Moderate,0,6,8,17,43,1,1,fs_significant_deficiency;questioned_costs;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 WA,NKGKD28ANWH5,Coupeville School District No. 204,Coupeville,2025,2025-08-GSAFAC-0000419371,2025-08-31,2026-08-25,881148,31,Moderate,10,4,0,17,86,2,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;late;prior_findings_reported;not_low_risk_auditee
@@ -16408,7 +16454,11 @@ WA,PDNCLY8MYJN3,"SPOKANE, CITY OF",Spokane,2025,2025-12-GSAFAC-0000425516,2025-1
 WA,V5TDDC46L783,WENATCHEE SCHOOL DISTRICT,Wenatchee,2025,2025-08-GSAFAC-0000418084,2025-08-31,2026-05-29,11625244,28,Moderate,10,4,5,9,0,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;questioned_costs;prior_findings_reported;not_low_risk_auditee
 WA,XUGJD7DMXLT3,CITY OF UNIVERSITY PLACE,University Place,2025,2025-12-GSAFAC-0000429353,2025-12-31,2026-11-09,10315931,28,Moderate,0,15,0,13,40,0,0,fs_material_weakness;late;prior_findings_reported
 WA,KMRXS36K5921,CITY OF RICHLAND,Richland,2025,2025-12-GSAFAC-0000427241,2025-12-31,2026-10-28,4729960,28,Moderate,0,15,0,13,28,0,0,fs_material_weakness;late;prior_findings_reported
+WA,EFKLFV5CKUE4,STEVENS COUNTY,Colville,2025,2025-12-GSAFAC-0000430125,2025-12-31,2026-12-17,9243071,27,Moderate,10,0,0,17,78,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
+WA,KLM1WJUA8DL9,GRAYS HARBOR COUNTY,Montesano,2025,2025-12-GSAFAC-0000436663,2025-12-31,2026-12-21,7330429,27,Moderate,10,0,0,17,82,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 WA,D56HFN1UVPX8,North Kitsap School District No. 400,Poulsbo,2025,2025-08-GSAFAC-0000415919,2025-08-31,2026-07-01,6342010,27,Moderate,10,4,0,13,31,1,0,fs_opinion_disclaimer_or_adverse;program_material_weakness;late;prior_findings_reported
+WA,ZG1SNDHCCH16,CITY OF COLLEGE PLACE,College Place,2025,2025-12-GSAFAC-0000436867,2025-12-31,2026-12-22,3555832,27,Moderate,10,0,0,17,83,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
+WA,L9WML447SXL9,COUNTY OF SAN JUAN,Friday Harbor,2025,2025-12-GSAFAC-0000435198,2025-12-31,2026-12-22,3160412,27,Moderate,10,0,0,17,83,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 WA,VKS6F5L95885,CITY OF SEDRO-WOOLLEY,Sedro Woolley,2025,2025-12-GSAFAC-0000435023,2025-12-31,2026-11-30,3057883,27,Moderate,10,0,0,17,61,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 WA,HT55NJ4BV5M1,"CLARKSTON, CITY OF",Clarkston,2025,2025-12-GSAFAC-0000431220,2025-12-31,2026-11-05,1922650,27,Moderate,10,0,0,17,36,0,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
 WA,DW38JANABVN7,PORT TOWNSEND PORT OF,Port Townsend,2025,2025-12-GSAFAC-0000428486,2025-12-31,2026-12-01,1905822,27,Moderate,10,0,0,17,62,1,0,fs_opinion_disclaimer_or_adverse;late;prior_findings_reported;not_low_risk_auditee
@@ -16529,6 +16579,7 @@ WA,K1LZF9QPDAL9,CITY OF MONROE,Monroe,2025,2025-12-GSAFAC-0000431099,2025-12-31,
 WA,SGBTK2G54NX7,PACIFIC COUNTY,South Bend,2025,2025-12-GSAFAC-0000429899,2025-12-31,2026-09-24,1111488,19,Moderate,10,0,0,9,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported;not_low_risk_auditee
 WA,WKFKRE8ZFML9,WHATCOM COUNCIL OF GOVERNMENTS,Bellingham,2025,2025-12-GSAFAC-0000417948,2025-12-31,2026-05-18,1085494,19,Moderate,10,0,0,9,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported;not_low_risk_auditee
 WA,Y8CWJRLRJAL8,DARRINGTON SCHOOL DISTRICT,Darrington,2025,2025-08-GSAFAC-0000419348,2025-08-31,2026-05-26,880417,19,Moderate,10,0,0,9,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported;not_low_risk_auditee
+WA,NT6RMN8THTN7,Whatcom County,Bellingham,2025,2025-12-GSAFAC-0000436524,2025-12-31,2026-12-18,14027499,17,Moderate,0,0,0,17,79,0,0,late;prior_findings_reported;not_low_risk_auditee
 WA,C4ATLXTSQ5U7,HOUSING AUTHORITY OF CITY OF WENATCHEE,Wenatchee,2025,2025-12-GSAFAC-0000428265,2025-12-31,2026-09-28,16569756,16,Moderate,0,4,3,9,0,1,1,program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 WA,RCE7TF4AH3L5,Oak Harbor School District No. 201,Oak Harbor,2025,2025-08-GSAFAC-0000406633,2025-08-31,2026-05-27,67496432,15,Moderate,10,0,0,5,0,0,0,fs_opinion_disclaimer_or_adverse;prior_findings_reported
 WA,RPM7CUJB7M69,City of Wenatchee,Wenatchee,2025,2025-12-GSAFAC-0000425775,2025-12-31,2026-09-24,43398424,15,Moderate,0,6,0,9,0,0,0,fs_significant_deficiency;prior_findings_reported;not_low_risk_auditee
@@ -16821,6 +16872,7 @@ WI,FLK7TP7277V8,School District of Thorp,Thorp,2025,2025-06-GSAFAC-0000400296,20
 WI,EF2LBSQN3P91,COUNTY OF LAFAYETTE,Darlington,2025,2025-12-GSAFAC-0000429063,2025-12-31,2026-10-02,49849679,32,Moderate,0,15,0,17,2,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WI,VGAPB5FPVPW7,School District of Bayfield,Bayfield,2025,2025-06-GSAFAC-0000415208,2025-06-30,2026-04-20,3458732,32,Moderate,0,15,0,17,21,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WI,KGJNG6JNMNS9,CITY OF BLOOMER,Bloomer,2025,2025-12-GSAFAC-0000431970,2025-12-31,2026-10-05,3083903,32,Moderate,0,15,0,17,5,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
+WI,RW5JY6UE7YZ8,CITY OF CHETEK,Chetek,2025,2025-12-GSAFAC-0000438057,2025-12-31,2026-12-21,2023029,32,Moderate,0,15,0,17,82,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WI,CN2CG5SL6AF5,CITY OF WATERTOWN,Watertown,2025,2025-12-GSAFAC-0000431691,2025-12-31,2026-10-01,1537533,32,Moderate,0,15,0,17,1,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WI,R62ZN7A5JL73,St. Francis School District,St Francis,2025,2025-06-GSAFAC-0000411928,2025-06-30,2026-03-31,1458076,32,Moderate,0,15,0,17,1,0,0,fs_material_weakness;late;prior_findings_reported;not_low_risk_auditee
 WI,GUQKELUHM3N7,School District of Hartford Jt. No. 1,Hartford,2025,2025-06-GSAFAC-0000392562,2025-06-30,2026-01-09,1413458,32,Moderate,0,21,6,5,0,2,2,fs_material_weakness;fs_significant_deficiency;repeat_finding;prior_findings_reported
@@ -17015,6 +17067,7 @@ WI,K7D8MJ2LNVK7,Lake Holcombe School District,Holcombe,2025,2025-06-GSAFAC-00003
 WI,G9NSMM2KGBL9,HOUSING AUTHORITY OF RACINE COUNTY,Racine,2025,2025-12-GSAFAC-0000431142,2025-12-31,2026-09-29,11688463,23,Moderate,0,0,14,9,0,4,4,questioned_costs;repeat_finding;prior_findings_reported;not_low_risk_auditee
 WI,YRZ6ZY8S2U57,School District of Waukesha,Waukesha,2025,2025-06-GSAFAC-0000405840,2025-06-30,2026-03-31,10666115,23,Moderate,0,6,0,17,1,3,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WI,NLMRNCH8JPC6,Wauwatosa School District,Wauwatosa,2025,2025-06-GSAFAC-0000405838,2025-06-30,2026-03-31,5381101,23,Moderate,0,6,0,17,1,1,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+WI,LM3JHN6KNQ66,SAWYER COUNTY,Hayward,2025,2025-12-GSAFAC-0000437643,2025-12-31,2026-12-21,2737289,23,Moderate,0,6,0,17,82,7,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WI,KRBVTAJ4ZEL6,SCHOOL DISTRICT OF BELOIT TURNER,Beloit,2025,2025-06-GSAFAC-0000414682,2025-06-30,2026-04-03,1443367,23,Moderate,0,6,0,17,4,0,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WI,HQN2N8QVWK16,SCHOOL DISTRICT OF ALMA CENTER-HUMBIRD-MERRILLAN,Alma Center,2025,2025-06-GSAFAC-0000415058,2025-06-30,2026-04-08,894874,23,Moderate,0,6,0,17,9,5,0,fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WI,C8MKF7GNTNM3,Stevens Point Housing Authority,Stevens Point,2025,2025-12-GSAFAC-0000419281,2025-12-31,2026-09-01,1861170,22,Moderate,0,4,9,9,0,2,1,program_material_weakness;program_modified_opinion;repeat_finding;prior_findings_reported;not_low_risk_auditee
@@ -17038,7 +17091,9 @@ WI,M3B6TBAHXY78,HOUSING AUTHORITY OF THE CITY OF BURLINGTON,Burlington,2025,2025
 WI,FBFMEENDEAP3,LAKE GENEVA-GENOA CITY UNION HIGH SCHOOL,Lake Geneva,2025,2025-06-GSAFAC-0000397381,2025-06-30,2026-01-13,1772055,18,Moderate,0,0,9,9,0,8,8,repeat_finding;prior_findings_reported;not_low_risk_auditee
 WI,YLQDAMD9L7B4,LAKE GENEVA JOINT #1 SCHOOL DISTRICT,Lake Geneva,2025,2025-06-GSAFAC-0000397417,2025-06-30,2026-01-13,1035323,18,Moderate,0,0,9,9,0,8,8,repeat_finding;prior_findings_reported;not_low_risk_auditee
 WI,LKXVFMKM4MZ3,SCHOOL DISTRICT OF BELOIT,Beloit,2025,2025-06-GSAFAC-0000405837,2025-06-30,2026-04-07,13733554,17,Moderate,0,0,0,17,8,1,0,late;prior_findings_reported;not_low_risk_auditee
+WI,WLT8QFB9NFZ3,CITY OF APPLETON,Appleton,2025,2025-12-GSAFAC-0000436930,2025-12-31,2026-12-23,7392742,17,Moderate,0,4,0,13,84,6,0,program_material_weakness;late;prior_findings_reported
 WI,DXM3E32CKK41,JUNEAU COUNTY HOUSING AUTHORITY,Mauston,2025,2025-12-GSAFAC-0000424789,2025-12-31,2026-08-05,5806909,17,Moderate,0,6,6,5,0,2,2,fs_significant_deficiency;repeat_finding;prior_findings_reported
+WI,GKMTGP1CGWN3,COUNTY OF ONEIDA,Rhinelander,2025,2025-12-GSAFAC-0000437877,2025-12-31,2026-12-22,4872132,17,Moderate,0,0,0,17,83,0,0,late;prior_findings_reported;not_low_risk_auditee
 WI,M6L5PH4KM423,School District of Cudahy,Cudahy,2025,2025-06-GSAFAC-0000416677,2025-06-30,2026-05-18,4313689,17,Moderate,0,0,0,17,49,3,0,late;prior_findings_reported;not_low_risk_auditee
 WI,ZLG2YYDBGL16,Ashland County Housing Authority,Mellen,2025,2025-03-GSAFAC-0000388838,2025-03-31,2025-12-15,3203693,17,Moderate,0,6,6,5,0,2,2,fs_significant_deficiency;repeat_finding;prior_findings_reported
 WI,GTBLH6WMHM73,BROWN DEER VILLAGE OF,Milwaukee,2025,2025-12-GSAFAC-0000429127,2025-12-31,2026-10-01,2102320,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -17079,7 +17134,6 @@ WI,PY5HBBDKMZ24,SUN PRAIRIE AREA SCHOOL DISTRICT,Sun Prairie,2025,2025-06-GSAFAC
 WI,JSXFC6WR5F24,APPLETON HOUSING AUTHORITY,Appleton,2025,2025-12-GSAFAC-0000434496,2025-12-31,2026-11-23,5247560,13,Low,0,0,0,13,54,0,0,late;prior_findings_reported
 WI,VMH4UPJ76P19,BURLINGTON AREA SCHOOL DISTRICT,Burlington,2025,2025-06-GSAFAC-0000414322,2025-06-30,2026-04-01,2391837,13,Low,0,0,0,13,2,0,0,late;prior_findings_reported
 WI,ZU6CF4NMFWT8,WAUNAKEE COMMUNITY SCHOOL DISTRICT,Waunakee,2025,2025-06-GSAFAC-0000413626,2025-06-30,2026-03-31,1782239,13,Low,0,0,0,13,1,0,0,late;prior_findings_reported
-WI,LM3JHN6KNQ66,Sawyer/LCO Transportation Commission,Hayward,2025,2025-12-GSAFAC-0000432092,2025-12-31,2026-10-12,1598668,13,Low,0,0,0,13,12,0,0,late;prior_findings_reported
 WI,DEV9KBTJDKC1,Mount Horeb Area Joint Fire Department,Mount Horeb,2025,2025-12-GSAFAC-0000429497,2025-12-31,2026-09-28,6571700,12,Low,0,0,3,9,0,1,1,repeat_finding;prior_findings_reported;not_low_risk_auditee
 WI,RYLTH42M2VG9,Randolph School District,Randolph,2025,2025-06-GSAFAC-0000399693,2025-06-30,2026-03-25,1593032,12,Low,0,0,3,9,0,2,1,repeat_finding;prior_findings_reported;not_low_risk_auditee
 WI,M7DYJMKQ9MH7,County of Dane,Madison,2025,2025-12-GSAFAC-0000427516,2025-12-31,2026-09-21,67570245,11,Low,0,6,0,5,0,0,0,fs_significant_deficiency;prior_findings_reported
@@ -17363,6 +17417,7 @@ WV,F1K1N7XKJ3N3,Brooke County Board of Education,Wellsburg,2025,2025-06-GSAFAC-0
 WV,LEJ2M9EGMWA8,Wetzel County Board of Education,New Martinsville,2025,2025-06-GSAFAC-0000413890,2025-06-30,2026-03-31,3879352,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 WV,Y9PCP32A6BE8,Hardy County Board of Education,Moorefield,2025,2025-06-GSAFAC-0000413643,2025-06-30,2026-03-31,3677840,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 WV,T1JHJ2HAEL77,CLARK CTY COMBHLTH DIST,Springfield,2025,2025-12-GSAFAC-0000431515,2025-12-30,2026-10-01,3589710,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
+WV,KTHEQMZ5BWN1,City of Sunbury,Sunbury,2025,2025-12-GSAFAC-0000440837,2025-12-31,2026-12-23,3011958,17,Moderate,0,0,0,17,84,0,0,late;prior_findings_reported;not_low_risk_auditee
 WV,NJA7HNESNS29,Webster County Board of Education,Webster Springs,2025,2025-06-GSAFAC-0000414145,2025-06-30,2026-03-31,2769236,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 WV,GJ7TTTFXLNB9,Canaan Valley Public Service District,Davis,2025,2025-06-GSAFAC-0000410441,2025-06-30,2026-03-31,2406664,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
 WV,L7LLXMMWKNJ5,Sun Valley Public Service District,Clarksburg,2025,2025-06-GSAFAC-0000413136,2025-06-30,2026-03-31,1720546,17,Moderate,0,0,0,17,1,0,0,late;prior_findings_reported;not_low_risk_auditee
@@ -17478,6 +17533,7 @@ WY,JRU1ADFHNL86,Natrona County School District No. 1,Casper,2025,2025-06-GSAFAC-
 WY,ZCTQHMRMB224,WESTON COUNTY,Newcastle,2025,2025-06-GSAFAC-0000408870,2025-06-30,2026-04-23,4080648,43,Elevated,0,21,5,17,24,0,0,fs_material_weakness;fs_significant_deficiency;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 WY,FBN9MR52TLH3,CITY OF NEWCASTLE,Newcastle,2025,2025-06-GSAFAC-0000399649,2025-06-30,2026-02-25,941918,43,Elevated,0,25,9,9,0,11,9,fs_material_weakness;fs_significant_deficiency;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
 WY,W8QKYMHVL4Z3,COUNTY OF CAMPBELL,Gillette,2025,2025-06-GSAFAC-0000427916,2025-06-30,2026-09-03,7904312,42,Elevated,0,21,0,21,157,1,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
+WY,NRGESCNEJA95,GREEN RIVER CITY WY,Green River,2025,2025-06-GSAFAC-0000440962,2025-06-30,2026-12-23,25727183,41,Elevated,0,15,5,21,268,0,0,fs_material_weakness;fs_material_noncompliance;late;prior_findings_reported;not_low_risk_auditee
 WY,MRGHEN93EM96,SOUTH BIG HORN COUNTY HOSPITAL DISTRICT,Basin,2025,2025-06-GSAFAC-0000418419,2025-06-30,2026-05-26,4589324,41,Elevated,0,21,3,17,57,1,1,fs_material_weakness;fs_significant_deficiency;repeat_finding;late;prior_findings_reported;not_low_risk_auditee
 WY,KJ9VECFR9BG3,HIGH MEADOW RANCH WATER DISTRICT,Pinedale,2025,2025-06-GSAFAC-0000419710,2025-06-30,2026-06-11,2490506,38,Elevated,0,21,0,17,73,1,0,fs_material_weakness;fs_significant_deficiency;late;prior_findings_reported;not_low_risk_auditee
 WY,GTTTBUCGE4M8,CONVERSE COUNTY AIRPORT,Douglas,2025,2025-06-GSAFAC-0000400909,2025-06-30,2026-02-09,4087307,37,Elevated,0,19,9,9,0,3,3,fs_material_weakness;program_material_weakness;repeat_finding;prior_findings_reported;not_low_risk_auditee
